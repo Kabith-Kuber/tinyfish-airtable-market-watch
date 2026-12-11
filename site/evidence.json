@@ -1,57 +1,106 @@
 {
-  "started_at": "2026-12-11T08:17:00.587Z",
-  "completed_at": "2026-12-11T08:17:42.421Z",
-  "source_url": "https://www.notion.com/pricing",
+  "started_at": "2026-12-11T22:33:03.077Z",
+  "completed_at": "2026-12-11T22:34:11.643Z",
+  "task": "Competitor product update monitoring",
+  "sources": [
+    {
+      "company": "Linear",
+      "url": "https://linear.app/changelog"
+    },
+    {
+      "company": "Asana",
+      "url": "https://help.asana.com/s/article/release-notes?language=en_US"
+    }
+  ],
   "tinyfish_status": "COMPLETED",
-  "tinyfish_run_id": null,
-  "base_id": "appjPRqyCQLBs8v2G",
-  "table_name": "Pricing Intelligence",
-  "plans": [
+  "updates": [
     {
-      "name": "Free",
-      "monthly": "$0 per seat / month",
-      "annual": "$0 per seat / month",
-      "source": "https://www.notion.com/pricing"
+      "company": "Linear",
+      "title": "Linear Documents",
+      "date": "2026-12-03",
+      "summary": "Introducing Linear Documents, a simple way for your whole company to write and share knowledge directly in the context of plans, projects, and agents.",
+      "source": "https://linear.app/changelog/2026-12-03-linear-documents"
     },
     {
-      "name": "Plus",
-      "monthly": "$12 per seat / month",
-      "annual": "$10 per seat / month",
-      "source": "https://www.notion.com/pricing"
+      "company": "Linear",
+      "title": "Bring Your Own Key (BYOK)",
+      "date": "2026-11-12",
+      "summary": "You can now bring your own key to Linear's cloud coding agent and use your existing provider credits and rates instead of Linear's.",
+      "source": "https://linear.app/changelog/2026-11-12-bring-your-own-key"
     },
     {
-      "name": "Business",
-      "monthly": "$24 per seat / month",
-      "annual": "$20 per seat / month",
-      "source": "https://www.notion.com/pricing"
+      "company": "Linear",
+      "title": "Mobile Diffs",
+      "date": "2026-11-04",
+      "summary": "Diffs, Linear's fast and focused review experience, is now available for iOS and Android. Review code, understand changes, and merge approved changes from your phone.",
+      "source": "https://linear.app/changelog/2026-11-04-mobile-diffs"
     },
     {
-      "name": "Enterprise",
-      "monthly": "Custom",
-      "annual": "Custom",
-      "source": "https://www.notion.com/pricing"
+      "company": "Asana",
+      "title": "AI Teammates in the assignee menu",
+      "date": "December 2026",
+      "summary": "Find suggested AI Teammates in the task assignee menu without typing their names.",
+      "source": "https://help.asana.com/s/article/ai-teammates"
+    },
+    {
+      "company": "Asana",
+      "title": "Knowledge on tasks and projects",
+      "date": "December 2026",
+      "summary": "Attach Pages, Meetings, Tables, and records to tasks and projects to keep related context together.",
+      "source": "https://help.asana.com/s/article/release-notes?language=en_US"
+    },
+    {
+      "company": "Asana",
+      "title": "Resource Hub",
+      "date": "December 2026",
+      "summary": "Share company-specific guidance, resources, and announcements in a centrally managed Resource Hub.",
+      "source": "https://help.asana.com/s/article/resource-hub?language=en_US"
     }
   ],
   "records": [
     {
-      "plan": "Free",
-      "recordId": "recvo9f2CWMG0dZ76",
+      "company": "Linear",
+      "title": "Linear Documents",
+      "date": "2026-12-03",
+      "recordId": "rec8bQ6LhRNlyXLQB",
       "verified": true
     },
     {
-      "plan": "Plus",
-      "recordId": "rec0STzmfxCp9srGu",
+      "company": "Linear",
+      "title": "Bring Your Own Key (BYOK)",
+      "date": "2026-11-12",
+      "recordId": "reczmBURy7nICCAwI",
       "verified": true
     },
     {
-      "plan": "Business",
-      "recordId": "recICpaIZOzwMGaSc",
+      "company": "Linear",
+      "title": "Mobile Diffs",
+      "date": "2026-11-04",
+      "recordId": "recli1LtvM2p3G8sm",
       "verified": true
     },
     {
-      "plan": "Enterprise",
-      "recordId": "recLXWTjJfbcUYIwk",
+      "company": "Asana",
+      "title": "AI Teammates in the assignee menu",
+      "date": "December 2026",
+      "recordId": "recLDxE6ykk3OHD2o",
+      "verified": true
+    },
+    {
+      "company": "Asana",
+      "title": "Knowledge on tasks and projects",
+      "date": "December 2026",
+      "recordId": "recAigDtvueBV6qeS",
+      "verified": true
+    },
+    {
+      "company": "Asana",
+      "title": "Resource Hub",
+      "date": "December 2026",
+      "recordId": "recHvW3Y7T4BvvtUL",
       "verified": true
     }
-  ]
+  ],
+  "base_id": "appjPRqyCQLBs8v2G",
+  "table_name": "Pricing Intelligence"
 }
