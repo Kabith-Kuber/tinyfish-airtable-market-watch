@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-12-11T08:02:44.864Z",
+  "completed_at": "2026-12-11T08:03:31.260Z",
+  "source_url": "https://www.notion.com/pricing",
+  "tinyfish_status": "COMPLETED",
+  "tinyfish_run_id": null,
+  "base_id": "appjPRqyCQLBs8v2G",
+  "table_name": "Pricing Intelligence",
+  "plans": [
+    {
+      "name": "Free",
+      "monthly": "$0",
+      "annual": "$0",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Plus",
+      "monthly": "$12",
+      "annual": "$10",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Business",
+      "monthly": "$24",
+      "annual": "$20",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Enterprise",
+      "monthly": "Custom",
+      "annual": "Custom",
+      "source": "https://www.notion.com/pricing"
+    }
+  ],
+  "records": [
+    {
+      "plan": "Free",
+      "recordId": "recvo9f2CWMG0dZ76",
+      "verified": true
+    },
+    {
+      "plan": "Plus",
+      "recordId": "rec0STzmfxCp9srGu",
+      "verified": true
+    },
+    {
+      "plan": "Business",
+      "recordId": "recICpaIZOzwMGaSc",
+      "verified": true
+    },
+    {
+      "plan": "Enterprise",
+      "recordId": "recLXWTjJfbcUYIwk",
+      "verified": true
+    }
+  ]
+}
