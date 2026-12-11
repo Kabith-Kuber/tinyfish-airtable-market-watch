@@ -1,0 +1,57 @@
+{
+  "started_at": "2026-12-11T08:17:00.587Z",
+  "completed_at": "2026-12-11T08:17:42.421Z",
+  "source_url": "https://www.notion.com/pricing",
+  "tinyfish_status": "COMPLETED",
+  "tinyfish_run_id": null,
+  "base_id": "appjPRqyCQLBs8v2G",
+  "table_name": "Pricing Intelligence",
+  "plans": [
+    {
+      "name": "Free",
+      "monthly": "$0 per seat / month",
+      "annual": "$0 per seat / month",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Plus",
+      "monthly": "$12 per seat / month",
+      "annual": "$10 per seat / month",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Business",
+      "monthly": "$24 per seat / month",
+      "annual": "$20 per seat / month",
+      "source": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Enterprise",
+      "monthly": "Custom",
+      "annual": "Custom",
+      "source": "https://www.notion.com/pricing"
+    }
+  ],
+  "records": [
+    {
+      "plan": "Free",
+      "recordId": "recvo9f2CWMG0dZ76",
+      "verified": true
+    },
+    {
+      "plan": "Plus",
+      "recordId": "rec0STzmfxCp9srGu",
+      "verified": true
+    },
+    {
+      "plan": "Business",
+      "recordId": "recICpaIZOzwMGaSc",
+      "verified": true
+    },
+    {
+      "plan": "Enterprise",
+      "recordId": "recLXWTjJfbcUYIwk",
+      "verified": true
+    }
+  ]
+}

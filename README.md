@@ -1,32 +1,53 @@
-# TinyFish × Airtable: Market Watch
+# Market Watch — TinyFish × Airtable
 
-This integration asks TinyFish to inspect a live pricing page, validates the structured response, writes each plan to Airtable, and reads every record back to verify synchronization. It is an independent partnership concept, not an official TinyFish or Airtable partnership.
+An independent integration concept by Kabith Kuber. TinyFish visits a live pricing page; Market Watch validates the returned plans, updates Airtable, and reads each record back before reporting success. This is a proposed use case, not an announced partnership or official Airtable product.
+
+**Demo:** [tinyfish-demo-gilt.vercel.app](https://tinyfish-demo-gilt.vercel.app) · **Airtable output:** [public view](https://airtable.com/appjPRqyCQLBs8v2G/shratIpA0Zi2CyKqs) · **Source inspected:** [Notion pricing](https://www.notion.com/pricing)
 
 ## Why Airtable
 
-Teams already use Airtable to organize market research. TinyFish supplies current information from websites that require navigation; Airtable gives people a shared, filterable place to review the result. The example checks [Notion pricing](https://www.notion.com/pricing) and records the displayed plans and billing options.
+Market researchers already collect competitive information in Airtable. Keeping a pricing table current requires revisiting live websites and copying each change into a shared base. TinyFish does the web navigation and extraction; Airtable supplies the collaborative destination. The demonstration uses Notion's pricing page because it has multiple plans and billing options that can be inspected on the live web.
 
-## Run
+## What happens in a run
 
-Use Node.js 20 or later. Create a local `.env` next to `run.mjs`:
+1. `run.mjs` sends a live-web task to TinyFish's synchronous automation API.
+2. It accepts only a completed response with nonempty plans, both billing values, and a Notion source URL.
+3. It looks up each plan by name in Airtable and creates or updates the record.
+4. It reads each saved record back and checks the exact written values.
+5. It saves `evidence/live-run.json` with source, times, extracted values, Airtable IDs, and verification status. No credential is written to evidence.
 
-```text
-AIRTABLE_TOKEN=your_scoped_token
-AIRTABLE_BASE_ID=your_app_id
-AIRTABLE_TABLE_NAME=Pricing Intelligence
-TINYFISH_API_KEY=your_tinyfish_key
-```
+The local control room presents genuine server events and lets you repeat the run. The hosted site is a clearly labeled replay of saved evidence; it cannot run an API call because its static deployment contains no secrets.
 
-The Airtable table currently has a `Name` single-line field and a `Notes` long-text field. Give the token `data.records:read` and `data.records:write` access to this base. `TINYFISH_API_KEY` can also be set as a process environment variable. Run:
+## Setup
+
+Requires Node.js 20+ and a TinyFish API key. Create a personal access token in Airtable with `data.records:read` and `data.records:write` for the selected base. Create a table with single-line `Name` and long-text `Notes` fields. Copy `.env.example` to `.env` and enter your own values. `.env` is ignored by Git.
 
 ```powershell
-node run.mjs
+Copy-Item .env.example .env
+node server.mjs
 ```
 
-The script calls TinyFish's synchronous web-agent endpoint, validates the source and required prices, writes each plan, then performs a read-back check for every Airtable record. A successful run saves `evidence/live-run.json` with real timestamps, returned prices, and Airtable record IDs. The script does not include credentials in that evidence file.
+Open `http://localhost:4173`, then select **Run a fresh check**. You can also run `node run.mjs` directly. The server listens only on `127.0.0.1`. It is for a local demonstration, not a public production API.
 
-## Verified run
+## Evidence and limits
 
-On December 11, 2026, a fresh TinyFish run returned four plans from Notion's live pricing page. All four records were written to the [demo Airtable base](https://airtable.com/appjPRqyCQLBs8v2G) and verified through Airtable's API. See [`evidence/live-run.json`](evidence/live-run.json). Pricing can change; review the source before acting on it.
+The [saved run](evidence/live-run.json) reflects actual observed prices at its timestamp; pricing may change. An [uncut proof recording](video/tinyfish-airtable-full-run.mp4) shows a fresh run and the public Airtable view. The 75-second [launch film](video/tinyfish-airtable-partnership-demo.mp4) is a separate edited marketing asset; it must never replace the proof. The proof includes the genuine wait time.
 
-The public demo site and video are being rebuilt around this Airtable workflow. The earlier n8n site is a separate concept and is not part of this submission.
+Current limitations: the workflow is scoped to one source and one table; it stores billing details in `Notes` because the demo base has only two writable fields. The local server keeps one run state in memory and does not provide multi-user authentication. TinyFish and Airtable errors cause an explicit failed state, including a partial Airtable write; retrying safely updates plans by name.
+
+## Project map
+
+- `run.mjs` — live execution, validation, Airtable upsert and read-back
+- `server.mjs` — local interface server and run event stream
+- `site/` — static demo and local control room frontend
+- `evidence/` — machine-readable real run result
+- `video/` — proof capture script, Remotion source and exported assets
+- `docs/` — architecture, recording, storyboard, partnership strategy and QA
+
+## Security
+
+Keep `.env` local. The static demo deploys only `site/`. Public Airtable sharing is limited to the demonstration view. Revoke demo tokens and unshare the view when the interview process concludes.
+
+## Attribution
+
+TinyFish and Airtable names identify the products in the proposed integration. Notion pricing is the inspected public source. This repository is an independent interview project.

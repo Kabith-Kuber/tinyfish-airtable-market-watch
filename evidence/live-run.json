@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-11T08:02:44.864Z",
-  "completed_at": "2026-12-11T08:03:31.260Z",
+  "started_at": "2026-12-11T08:17:00.587Z",
+  "completed_at": "2026-12-11T08:17:42.421Z",
   "source_url": "https://www.notion.com/pricing",
   "tinyfish_status": "COMPLETED",
   "tinyfish_run_id": null,
@@ -9,20 +9,20 @@
   "plans": [
     {
       "name": "Free",
-      "monthly": "$0",
-      "annual": "$0",
+      "monthly": "$0 per seat / month",
+      "annual": "$0 per seat / month",
       "source": "https://www.notion.com/pricing"
     },
     {
       "name": "Plus",
-      "monthly": "$12",
-      "annual": "$10",
+      "monthly": "$12 per seat / month",
+      "annual": "$10 per seat / month",
       "source": "https://www.notion.com/pricing"
     },
     {
       "name": "Business",
-      "monthly": "$24",
-      "annual": "$20",
+      "monthly": "$24 per seat / month",
+      "annual": "$20 per seat / month",
       "source": "https://www.notion.com/pricing"
     },
     {
