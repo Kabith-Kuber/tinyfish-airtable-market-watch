@@ -1,53 +1,61 @@
 # Market Watch — TinyFish × Airtable
 
-An independent integration concept by Kabith Kuber. TinyFish visits a live pricing page; Market Watch validates the returned plans, updates Airtable, and reads each record back before reporting success. This is a proposed use case, not an announced partnership or official Airtable product.
-
-**Demo:** [tinyfish-demo-gilt.vercel.app](https://tinyfish-demo-gilt.vercel.app) · **Airtable output:** [public view](https://airtable.com/appjPRqyCQLBs8v2G/shratIpA0Zi2CyKqs) · **Source inspected:** [Notion pricing](https://www.notion.com/pricing)
+An independent proposed integration by Kabith Kuber. Product marketing teams can select competitor changelogs, ask TinyFish to research the live web, and review source-linked updates written to Airtable. This is not an announced partnership.
 
 ## Why Airtable
 
-Market researchers already collect competitive information in Airtable. Keeping a pricing table current requires revisiting live websites and copying each change into a shared base. TinyFish does the web navigation and extraction; Airtable supplies the collaborative destination. The demonstration uses Notion's pricing page because it has multiple plans and billing options that can be inspected on the live web.
+Airtable gives business teams a shared place to review and act on competitive intelligence. TinyFish supplies the external web research. The integration closes the gap between public release notes and the team's working records: titles, dates, summaries and original sources, with a verified write receipt.
 
-## What happens in a run
+## Run locally
 
-1. `run.mjs` sends a live-web task to TinyFish's synchronous automation API.
-2. It accepts only a completed response with nonempty plans, both billing values, and a Notion source URL.
-3. It looks up each plan by name in Airtable and creates or updates the record.
-4. It reads each saved record back and checks the exact written values.
-5. It saves `evidence/live-run.json` with source, times, extracted values, Airtable IDs, and verification status. No credential is written to evidence.
-
-The local control room presents genuine server events and lets you repeat the run. The hosted site is a clearly labeled replay of saved evidence; it cannot run an API call because its static deployment contains no secrets.
-
-## Setup
-
-Requires Node.js 20+ and a TinyFish API key. Create a personal access token in Airtable with `data.records:read` and `data.records:write` for the selected base. Create a table with single-line `Name` and long-text `Notes` fields. Copy `.env.example` to `.env` and enter your own values. `.env` is ignored by Git.
+Requires Node.js 20+, a TinyFish API key with credits, and an Airtable personal access token with `data.records:read` and `data.records:write` for your selected base. Create a table with `Name` (single-line text) and `Notes` (long text).
 
 ```powershell
 Copy-Item .env.example .env
+# Set TINYFISH_API_KEY, AIRTABLE_TOKEN, AIRTABLE_BASE_ID, AIRTABLE_TABLE_NAME locally.
 node server.mjs
 ```
 
-Open `http://localhost:4173`, then select **Run a fresh check**. You can also run `node run.mjs` directly. The server listens only on `127.0.0.1`. It is for a local demonstration, not a public production API.
+Open http://localhost:4173, select Linear and/or Asana, then **Run live research**. Credentials never go to the frontend. Linear alone is the focused demo case; live execution can take several minutes. A CLI run is also available: `node run.mjs Linear`.
 
-## Evidence and limits
+## What the integration actually does
 
-The [saved run](evidence/live-run.json) reflects actual observed prices at its timestamp; pricing may change. An [uncut proof recording](video/tinyfish-airtable-full-run.mp4) shows a fresh run and the public Airtable view. The 75-second [launch film](video/tinyfish-airtable-partnership-demo.mp4) is a separate edited marketing asset; it must never replace the proof. The proof includes the genuine wait time.
+1. Reads existing Airtable records to verify read access and match existing updates.
+2. Sends the chosen live changelog URL and extraction task to TinyFish.
+3. Validates required fields and the source hostname.
+4. Displays returned updates while synchronization is in progress.
+5. Creates or updates Airtable records, matching normalized company/title strings.
+6. Reads every written record back and compares Name and Notes exactly.
+7. Saves evidence/live-run.json with source links, timestamps, actual record IDs and verified saved fields.
 
-Current limitations: the workflow is scoped to one source and one table; it stores billing details in `Notes` because the demo base has only two writable fields. The local server keeps one run state in memory and does not provide multi-user authentication. TinyFish and Airtable errors cause an explicit failed state, including a partial Airtable write; retrying safely updates plans by name.
+The workspace includes source selection, real execution events, elapsed time, search, sorting, record inspection, clipboard copy, CSV export, and a presentation mode. The Activity tab shows actual server events. The Integration tab explains field mapping.
 
-## Project map
+## Required recordings
 
-- `run.mjs` — live execution, validation, Airtable upsert and read-back
-- `server.mjs` — local interface server and run event stream
-- `site/` — static demo and local control room frontend
-- `evidence/` — machine-readable real run result
-- `video/` — proof capture script, Remotion source and exported assets
-- `docs/` — architecture, recording, storyboard, partnership strategy and QA
+- [Uninterrupted proof of execution](deliverables/final/tinyfish-airtable-uncut-run.mp4): the entire genuine run, with no cuts or speed changes.
+- [75-second launch demo](deliverables/final/tinyfish-airtable-demo.mp4): a separately edited film using the same real run, with accelerated sections labelled.
+- [Voiceover script](deliverables/final/demo-script.md).
 
-## Security
+These large files are local deliverables, intentionally excluded from Git. For a recruiter submission, attach both MP4 files or upload them to a file-sharing service and replace these relative links with accessible URLs. No new public upload has been made. The source repository is https://github.com/Kabith-Kuber/tinyfish-airtable-market-watch ; local changes must be published before that repository reflects this redesign.
 
-Keep `.env` local. The static demo deploys only `site/`. Public Airtable sharing is limited to the demonstration view. Revoke demo tokens and unshare the view when the interview process concludes.
+## Validation
 
-## Attribution
+```powershell
+node --check run.mjs
+node --check server.mjs
+node --check site/app.js
+node tests/integration.mjs
+node tests/browser.mjs
+```
 
-TinyFish and Airtable names identify the products in the proposed integration. Notion pricing is the inspected public source. This repository is an independent interview project.
+The browser checks require Playwright (`npm install --no-save playwright`, then `npx playwright install chromium`). The application itself uses Node built-ins and static HTML/CSS/JS; there is no frontend build step. Video commands and capture details are in video/README.md.
+
+## Scope and limits
+
+The local server binds to 127.0.0.1 and supports one active run. The hosted site is a saved-evidence preview, not a hosted execution backend. TinyFish's synchronous endpoint does not expose a browser stream here: the interface shows real request and result events, not fabricated navigation. Writes are not transactional; partial verified results remain visible on failure and retry updates matching records. Normalized titles reduce capitalization duplicates, but renamed launches can still produce separate records. Existing older records are retained. Source-domain checks and read-back verification are not independent fact-checking of every extracted statement.
+
+The configured demo table retains the legacy name `Pricing Intelligence`; the actual demo now monitors product releases. Its Notes field stores date, summary, source and checked time. No fake data is used.
+
+## Design and attribution
+
+Manrope provides headings and application text; IBM Plex Mono identifies technical evidence. Warm paper, charcoal and restrained orange distinguish actions from data. Native CSS/SVG motion avoids adding a UI framework just for animation. The first-session fishbowl is an original illustration, not an official logo, and respects reduced motion. TinyFish's official favicon is used in navigation. Airtable is identified by name and actual captured interface; no invented logo is used. This project is not endorsed or sponsored by either company.

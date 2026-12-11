@@ -7,3 +7,19 @@ video/*.webm
 video/.agents/
 video/skills-lock.json
 
+
+deliverables/
+video/public/*.mp4
+video/*.mp4
+
+
+!site/demo/
+!site/recording/
+!site/demo/tinyfish-airtable-demo.mp4
+!site/recording/tinyfish-airtable-uncut-run.mp4
+!site/demo/thumbnail.png
+!site/demo.html
+!site/demo-script.md
+!site/evidence.json
+!site/assets/
+

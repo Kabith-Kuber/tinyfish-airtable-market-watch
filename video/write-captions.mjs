@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const cues=[[0,3,'Your competitors shipped. Did your team notice?'],[3,7,'TinyFish web research. Airtable records. One connected workflow.'],[7,15,'Choose a live changelog and start the research.'],[15,24,'TinyFish researches the live page. Actual footage; waiting accelerated.'],[24,31,'Three updates written to Airtable and read back to verify.'],[31,39,'The launch. The context. The original source.'],[39,47,'Inspect the exact saved fields behind the checkmark.'],[47,61,'The actual Airtable record: company, date, summary, source and check time.'],[61,68,'Less copying. More context for your team.'],[68,75,'Airtable organizes your work. TinyFish does the web work. Proposed integration.']];
+const time=s=>`00:${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')},000`;
+fs.writeFileSync('deliverables/final/demo-captions.srt',cues.map(([a,b,t],i)=>`${i+1}\n${time(a)} --> ${time(b)}\n${t}\n`).join('\n'));
+fs.writeFileSync('deliverables/final/demo-captions.json',JSON.stringify(cues.map(([a,b,text])=>({text,startMs:a*1000,endMs:b*1000,timestampMs:null,confidence:null})),null,2));

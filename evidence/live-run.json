@@ -1,15 +1,11 @@
 {
-  "started_at": "2026-12-11T22:33:03.077Z",
-  "completed_at": "2026-12-11T22:34:11.643Z",
+  "started_at": "2026-12-11T23:23:07.380Z",
+  "completed_at": "2026-12-11T23:23:47.915Z",
   "task": "Competitor product update monitoring",
   "sources": [
     {
       "company": "Linear",
       "url": "https://linear.app/changelog"
-    },
-    {
-      "company": "Asana",
-      "url": "https://help.asana.com/s/article/release-notes?language=en_US"
     }
   ],
   "tinyfish_status": "COMPLETED",
@@ -17,88 +13,88 @@
     {
       "company": "Linear",
       "title": "Linear Documents",
-      "date": "2026-12-03",
-      "summary": "Introducing Linear Documents, a simple way for your whole company to write and share knowledge directly in the context of plans, projects, and agents.",
+      "date": "December 3, 2026",
+      "summary": "We're introducing Linear Documents, a simple way for your whole company to write and share knowledge directly in the context of your plans, projects, and agents, so teams can directly turn ideas into shipped features.",
       "source": "https://linear.app/changelog/2026-12-03-linear-documents"
     },
     {
       "company": "Linear",
-      "title": "Bring Your Own Key (BYOK)",
-      "date": "2026-11-12",
-      "summary": "You can now bring your own key to Linear's cloud coding agent and use your existing provider credits and rates instead of Linear's.",
+      "title": "Bring your own key (BYOK)",
+      "date": "November 12, 2026",
+      "summary": "You can now bring your own key to Linear's cloud coding agent and use your existing provider credits and negotiated rates.",
       "source": "https://linear.app/changelog/2026-11-12-bring-your-own-key"
     },
     {
       "company": "Linear",
       "title": "Mobile Diffs",
-      "date": "2026-11-04",
-      "summary": "Diffs, Linear's fast and focused review experience, is now available for iOS and Android. Review code, understand changes, and merge approved changes from your phone.",
+      "date": "November 5, 2026",
+      "summary": "Diffs, Linear's fast and focused review experience, is now available for iOS and Android.",
       "source": "https://linear.app/changelog/2026-11-04-mobile-diffs"
-    },
-    {
-      "company": "Asana",
-      "title": "AI Teammates in the assignee menu",
-      "date": "December 2026",
-      "summary": "Find suggested AI Teammates in the task assignee menu without typing their names.",
-      "source": "https://help.asana.com/s/article/ai-teammates"
-    },
-    {
-      "company": "Asana",
-      "title": "Knowledge on tasks and projects",
-      "date": "December 2026",
-      "summary": "Attach Pages, Meetings, Tables, and records to tasks and projects to keep related context together.",
-      "source": "https://help.asana.com/s/article/release-notes?language=en_US"
-    },
-    {
-      "company": "Asana",
-      "title": "Resource Hub",
-      "date": "December 2026",
-      "summary": "Share company-specific guidance, resources, and announcements in a centrally managed Resource Hub.",
-      "source": "https://help.asana.com/s/article/resource-hub?language=en_US"
     }
   ],
   "records": [
     {
       "company": "Linear",
       "title": "Linear Documents",
-      "date": "2026-12-03",
+      "date": "December 3, 2026",
+      "summary": "We're introducing Linear Documents, a simple way for your whole company to write and share knowledge directly in the context of your plans, projects, and agents, so teams can directly turn ideas into shipped features.",
+      "source": "https://linear.app/changelog/2026-12-03-linear-documents",
       "recordId": "rec8bQ6LhRNlyXLQB",
-      "verified": true
+      "verified": true,
+      "action": "updated",
+      "checked_at": "2026-12-11T23:23:46.372Z",
+      "fields": {
+        "Attachment Summary": {
+          "state": "error",
+          "errorType": "emptyDependency",
+          "value": null,
+          "isStale": false
+        },
+        "Name": "Linear: Linear Documents",
+        "Notes": "Product update monitor\nCompany: Linear\nDate: December 3, 2026\nSummary: We're introducing Linear Documents, a simple way for your whole company to write and share knowledge directly in the context of your plans, projects, and agents, so teams can directly turn ideas into shipped features.\nSource: https://linear.app/changelog/2026-12-03-linear-documents\nChecked: 2026-12-11T23:23:46.372Z"
+      }
     },
     {
       "company": "Linear",
-      "title": "Bring Your Own Key (BYOK)",
-      "date": "2026-11-12",
-      "recordId": "reczmBURy7nICCAwI",
-      "verified": true
+      "title": "Bring your own key (BYOK)",
+      "date": "November 12, 2026",
+      "summary": "You can now bring your own key to Linear's cloud coding agent and use your existing provider credits and negotiated rates.",
+      "source": "https://linear.app/changelog/2026-11-12-bring-your-own-key",
+      "recordId": "recfiy0yzGKvhttbx",
+      "verified": true,
+      "action": "updated",
+      "checked_at": "2026-12-11T23:23:47.064Z",
+      "fields": {
+        "Attachment Summary": {
+          "state": "error",
+          "errorType": "emptyDependency",
+          "value": null,
+          "isStale": false
+        },
+        "Name": "Linear: Bring your own key (BYOK)",
+        "Notes": "Product update monitor\nCompany: Linear\nDate: November 12, 2026\nSummary: You can now bring your own key to Linear's cloud coding agent and use your existing provider credits and negotiated rates.\nSource: https://linear.app/changelog/2026-11-12-bring-your-own-key\nChecked: 2026-12-11T23:23:47.064Z"
+      }
     },
     {
       "company": "Linear",
       "title": "Mobile Diffs",
-      "date": "2026-11-04",
+      "date": "November 5, 2026",
+      "summary": "Diffs, Linear's fast and focused review experience, is now available for iOS and Android.",
+      "source": "https://linear.app/changelog/2026-11-04-mobile-diffs",
       "recordId": "recli1LtvM2p3G8sm",
-      "verified": true
-    },
-    {
-      "company": "Asana",
-      "title": "AI Teammates in the assignee menu",
-      "date": "December 2026",
-      "recordId": "recLDxE6ykk3OHD2o",
-      "verified": true
-    },
-    {
-      "company": "Asana",
-      "title": "Knowledge on tasks and projects",
-      "date": "December 2026",
-      "recordId": "recAigDtvueBV6qeS",
-      "verified": true
-    },
-    {
-      "company": "Asana",
-      "title": "Resource Hub",
-      "date": "December 2026",
-      "recordId": "recHvW3Y7T4BvvtUL",
-      "verified": true
+      "verified": true,
+      "action": "updated",
+      "checked_at": "2026-12-11T23:23:47.546Z",
+      "fields": {
+        "Attachment Summary": {
+          "state": "error",
+          "errorType": "emptyDependency",
+          "value": null,
+          "isStale": false
+        },
+        "Name": "Linear: Mobile Diffs",
+        "Notes": "Product update monitor\nCompany: Linear\nDate: November 5, 2026\nSummary: Diffs, Linear's fast and focused review experience, is now available for iOS and Android.\nSource: https://linear.app/changelog/2026-11-04-mobile-diffs\nChecked: 2026-12-11T23:23:47.546Z"
+      }
     }
   ],
   "base_id": "appjPRqyCQLBs8v2G",
