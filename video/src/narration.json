@@ -1,56 +1,56 @@
 [
   {
-    "start": 0,
-    "text": "Your competitors shipped. Did your team notice?",
+    "start": 0.15,
+    "text": "What changed in your market this week? Start with the pages your team already checks.",
     "file": "voiceover/01.wav",
-    "seconds": 2.56
+    "seconds": 4.48
   },
   {
-    "start": 4,
-    "text": "Release notes are public. Turning them into a useful team record still takes work.",
+    "start": 4.880000000000001,
+    "text": "Open Market Watch. Pick Linear, Asana, or both. Here we are following the Linear changelog.",
     "file": "voiceover/02.wav",
-    "seconds": 4.59
+    "seconds": 5.7
   },
   {
-    "start": 10,
-    "text": "Meet Market Watch, powered by TinyFish and Airtable.",
+    "start": 10.826,
+    "text": "One click starts the research. First we check Airtable for releases the team already knows about.",
     "file": "voiceover/03.wav",
-    "seconds": 3.29
+    "seconds": 5.7
   },
   {
-    "start": 15,
-    "text": "Choose Linear, Asana, or both. Then start a live research run.",
+    "start": 16.772,
+    "text": "Now Tiny Fish visits the live page. Watch the activity feed as the request moves from research to extraction.",
     "file": "voiceover/04.wav",
-    "seconds": 3.9
+    "seconds": 7.1
   },
   {
-    "start": 22,
-    "text": "TinyFish visits the selected changelogs and brings back the release, date, summary, and original source.",
+    "start": 24.125999999999998,
+    "text": "Each update comes back with a title, a summary, and a link. Open that link when a launch deserves a closer look.",
     "file": "voiceover/05.wav",
-    "seconds": 6.55
+    "seconds": 6.68
   },
   {
-    "start": 33,
-    "text": "The app checks the fields, matches existing entries, and writes each update into Airtable.",
+    "start": 31.05333333333333,
+    "text": "Next we match the release against existing records. That lets a second run update the team's notes.",
     "file": "voiceover/06.wav",
-    "seconds": 5.21
+    "seconds": 5.89
   },
   {
-    "start": 44,
-    "text": "Then it reads the saved record back. Only a matching result earns the verification receipt.",
+    "start": 37.19133333333333,
+    "text": "Here is the verification step. We read the saved fields back from Airtable and compare them with the original result.",
     "file": "voiceover/07.wav",
-    "seconds": 5.42
+    "seconds": 6.89
   },
   {
-    "start": 55,
-    "text": "Now your team has a source-linked review queue, ready to inspect and share.",
+    "start": 44.332,
+    "text": "Look at the actual record. The team can see what shipped, where it came from, and when it was checked.",
     "file": "voiceover/08.wav",
-    "seconds": 4.03
+    "seconds": 5.08
   },
   {
-    "start": 65,
-    "text": "The web keeps moving. Your team stays in the loop.",
+    "start": 49.659333333333336,
+    "text": "That gives your next competitive briefing a starting point everyone can inspect. Tiny Fish finds the update. Airtable keeps the evidence.",
     "file": "voiceover/09.wav",
-    "seconds": 2.75
+    "seconds": 8.06
   }
 ]

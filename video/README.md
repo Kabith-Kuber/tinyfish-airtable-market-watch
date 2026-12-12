@@ -1,3 +1,12 @@
+# Current release
+
+The 60-second CurrentRun film uses the same production recording as the uninterrupted proof. Run the following commands from video after npm ci.
+
+    Copy-Item ../site/recording/tinyfish-airtable-uncut-run.mp4 public/current-run.mp4
+    npx remotion render src/index.tsx CurrentRun output/current.mp4 --codec=h264
+
+The narration and scene starts are in src/narration.json. Real execution timestamps are in src/current-run.json. The voice is Kokoro af_heart. Earlier compositions below document previous releases.
+
 # Current launch film
 
 The current public film is the 60-second `FastLaunch` composition in `src/fast-launch.tsx`. It uses original animated typography and workflow graphics, genuine captured execution highlights, and the lighter Kokoro `af_heart` voice. The current workspace has a newer aquatic progress design; the execution footage preserves the actual earlier run.
