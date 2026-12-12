@@ -1,20 +1,16 @@
-# Market Watch — TinyFish × Airtable
+# Market Watch · TinyFish × Airtable
 
-An independent integration concept by Kabith Kuber. Market Watch monitors public product changelogs and turns verified launch details into source-linked Airtable records. This is a proposed integration, not an announced partnership.
+What did a competitor ship before your next team call? Market Watch sends TinyFish to a public changelog and brings the releases back to an Airtable review queue. Each entry includes a summary and the original source. This independent integration was built by Kabith Kuber.
 
-## Why Airtable
+**[Open the workspace](https://tinyfish-demo-gilt.vercel.app/home/)** · **[Watch the 60-second demo](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)** · **[Watch the whole run, uncut](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)**
 
-Product marketing teams need to move public product signals into a shared place where they can review, assign, and act on them. TinyFish does the live-web research; Airtable is the team's working queue. The integration connects those jobs and verifies that each Airtable record contains what the research returned.
+## Why I picked Airtable
 
-## Try the deployed demo
+A changelog answers “what shipped?” The next question for a product marketer is “which of these belongs in our briefing?” Airtable gives the team a shared place to make that call. TinyFish handles the part that happens outside the base, reading the live page and collecting the source for each release. Market Watch connects the two and checks that the saved fields match what came back.
 
-- [Market Watch home page and interactive workspace](https://tinyfish-demo-gilt.vercel.app/)
-- [Launch film and continuous execution proof](https://tinyfish-demo-gilt.vercel.app/demo.html)
-- [60-second launch film](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)
-- [140-second uninterrupted proof](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)
-- [Narration transcript](site/demo-script.md)
+## Try the recorded workflow
 
-The launch film is a narrated, edited story cut with an original music bed. The continuous proof is a separate, uncut screen recording of the execution. The home page embeds the interactive workspace; choose Linear and/or Asana, then start a live run. A hosted run streams real completed server events and returns the actual Airtable records when finished. The live API requires the deployment's server-side credentials.
+Select **Linear** in the workspace and click **Run live research**. Follow the activity feed, select a result, then open its original source or its Airtable record. The filmed run surfaced **Linear Documents**, **Bring your own key**, and **Mobile Diffs**. A fresh run reflects what is on the changelog when you start it.
 
 ## Run locally
 
@@ -45,35 +41,12 @@ The local runner exposes `GET /api/state`, `POST /api/run`, and `GET /api/eviden
 
 The static front end is in `site/`. The root page is the landing page; `/home/` is the embedded app workspace. `site/demo.html` keeps the edited film and uncut proof clearly separate. `vercel.json` sets the static output directory and the maximum function duration; actual duration limits still depend on the Vercel plan.
 
-## Required recording files
+## Video and development
 
-- Continuous proof: [`site/recording/tinyfish-airtable-uncut-run.mp4`](site/recording/tinyfish-airtable-uncut-run.mp4)
-- Edited launch film: [`site/demo/tinyfish-airtable-demo.mp4`](site/demo/tinyfish-airtable-demo.mp4)
-- Thumbnail: [`site/demo/thumbnail.png`](site/demo/thumbnail.png)
-- Voiceover script: [`site/demo-script.md`](site/demo-script.md)
+- [Launch script and shot list](site/demo-script.md)
+- [Editable Remotion composition and render instructions](video/README.md)
+- [Audio and asset credits](video/ASSETS_AND_LICENSES.md)
 
-The continuous recording is preserved as a separate file. Do not replace it with the edited film. The launch film is 60 seconds, 1920 × 1080, 30 fps, H.264 with AAC narration and music. The proof recording is 140 seconds, 1920 × 1080, 25 fps, at original speed.
+Run the integration checks with `node tests/integration.mjs`. For browser checks, install Playwright and Chromium, start the local server, and run `node tests/browser.mjs`.
 
-## Validate
-
-```powershell
-node --check run.mjs
-node --check server.mjs
-node --check site/app.js
-node --check api/run.mjs
-node --check api/state.mjs
-node tests/integration.mjs
-node tests/browser.mjs
-```
-
-The current launch film includes locally generated narration and an original music bed. Its additional 4K/60 export is an upscale of the native 1080p/30 film; the vertical export is letterboxed for interface legibility. The editable source, export commands, audio provenance, and limitations are in [`video/README.md`](video/README.md) and [`video/ASSETS_AND_LICENSES.md`](video/ASSETS_AND_LICENSES.md).
-
-The browser checks require Playwright (`npm install --no-save playwright`, then `npx playwright install chromium`). The application uses Node built-ins and static HTML/CSS/JS. Video source and Remotion commands are documented in [`video/README.md`](video/README.md).
-
-## Scope and limits
-
-The TinyFish request is synchronous: the browser receives actual events as each integration step completes, but does not show a live browser stream. Airtable writes are not transactional. If a run fails after a write, the verified partial result remains; retrying updates matching rows. Matching reduces duplicates when capitalization changes, but renamed launches can become separate rows. Source-domain validation checks the link's host, not every factual claim in a summary. The configured destination table retains the legacy Airtable table name `Pricing Intelligence`; its records now store product releases in `Name` and `Notes`.
-
-## Design
-
-Warm white, deep blue-green, light water tones, and restrained orange make the research path visible without turning the page into a generic AI dashboard. The SVG flow diagram shows source pages → TinyFish → collect, verify, and review. Its Linear and Asana nodes are keyboard-accessible controls that select the source in the workspace. Motion is CSS/SVG based and respects reduced-motion preferences. The integrations are independent concepts and are not endorsed by either company.
+A run starts when someone requests it. The activity feed shows completed steps. Retrying matches existing releases by company and normalized title. Renamed releases may create another row. The default Airtable table name is `Pricing Intelligence` for compatibility.

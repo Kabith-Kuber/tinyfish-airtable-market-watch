@@ -1,56 +1,98 @@
 [
   {
-    "start": 0.15,
-    "text": "Your competitor just shipped. Can you find the release before your next team call? Watch this.",
+    "start": 0.0,
+    "text": "The web changed. Did you catch it?",
     "file": "voiceover/01.wav",
-    "seconds": 5.16
+    "seconds": 1.92
   },
   {
-    "start": 5.562666666666667,
-    "text": "Open Market Watch. Pick Linear, Asana, or both. Here we are following the Linear changelog.",
+    "start": 3.75,
+    "text": "Another changelog. Another tab to refresh.",
     "file": "voiceover/02.wav",
-    "seconds": 5.74
+    "seconds": 2.517333333333333
   },
   {
-    "start": 11.551333333333334,
-    "text": "One click starts the research. First we check Airtable for releases the team already knows about.",
+    "start": 7.5,
+    "text": "Which release actually belongs in your next briefing?",
     "file": "voiceover/03.wav",
-    "seconds": 5.61
+    "seconds": 2.816
   },
   {
-    "start": 17.412,
-    "text": "Now Tiny Fish visits the live page. Watch the activity feed as the request moves from research to extraction.",
+    "start": 11.25,
+    "text": "Give that question to a live web agent.",
     "file": "voiceover/04.wav",
-    "seconds": 7.04
+    "seconds": 2.304
   },
   {
-    "start": 24.701999999999998,
-    "text": "Each update comes back with a title, a summary, and a link. Open that link when a launch deserves a closer look.",
+    "start": 15.0,
+    "text": "Pick Linear. One click starts the run.",
     "file": "voiceover/05.wav",
-    "seconds": 6.78
+    "seconds": 2.112
   },
   {
-    "start": 31.735999999999997,
-    "text": "Next we match the release against existing records. That lets a second run update the team's notes.",
+    "start": 18.75,
+    "text": "First, check what the team already has in Airtable.",
     "file": "voiceover/06.wav",
-    "seconds": 5.76
+    "seconds": 2.624
   },
   {
-    "start": 37.745999999999995,
-    "text": "Here is the verification step. We read the saved fields back from Airtable and compare them with the original result.",
+    "start": 22.5,
+    "text": "TinyFish opens the live changelog and researches it autonomously.",
     "file": "voiceover/07.wav",
-    "seconds": 6.85
+    "seconds": 3.60425
   },
   {
-    "start": 44.843999999999994,
-    "text": "Look at the actual record. The team can see what shipped, where it came from, and when it was checked.",
+    "start": 26.25,
+    "text": "The feed updates as each step completes. No refreshing.",
     "file": "voiceover/08.wav",
-    "seconds": 5.1
+    "seconds": 3.1786666666666665
   },
   {
-    "start": 50.19266666666666,
-    "text": "Walk into your next briefing with the release and the receipt. Tiny Fish finds it. Airtable keeps it.",
+    "start": 30.0,
+    "text": "First catch. Linear Documents, with the original release link.",
     "file": "voiceover/09.wav",
-    "seconds": 5.82
+    "seconds": 3.562666666666667
+  },
+  {
+    "start": 33.75,
+    "text": "Next up, bring your own key for Linear\u2019s coding agent.",
+    "file": "voiceover/10.wav",
+    "seconds": 2.986666666666667
+  },
+  {
+    "start": 37.5,
+    "text": "And mobile diffs, straight from the same changelog.",
+    "file": "voiceover/11.wav",
+    "seconds": 2.688
+  },
+  {
+    "start": 41.25,
+    "text": "One source. Three releases. Each one cites its source.",
+    "file": "voiceover/12.wav",
+    "seconds": 3.2213333333333334
+  },
+  {
+    "start": 45.0,
+    "text": "Market Watch reads the saved fields back and checks for a match.",
+    "file": "voiceover/13.wav",
+    "seconds": 3.584
+  },
+  {
+    "start": 48.75,
+    "text": "Here\u2019s the actual Airtable record. Open it yourself.",
+    "file": "voiceover/14.wav",
+    "seconds": 2.986666666666667
+  },
+  {
+    "start": 52.5,
+    "text": "Now your team can brief from the evidence.",
+    "file": "voiceover/15.wav",
+    "seconds": 2.048
+  },
+  {
+    "start": 56.25,
+    "text": "Open Market Watch. Pick your changelog. Catch the next release.",
+    "file": "voiceover/16.wav",
+    "seconds": 3.604125
   }
 ]
