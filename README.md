@@ -5,7 +5,7 @@ TinyFish researches a public product changelog. Market Watch saves the releases 
 ## Open it
 
 - [Interactive workspace](https://tinyfish-demo-gilt.vercel.app/home/)
-- [Launch video](https://drive.google.com/drive/my-drive) — public Drive link will replace this when upload completes
+- [Launch video](https://drive.google.com/file/d/15-tucJ5zz8OC1FVrqobmviRGaWdfNIin/view?usp=drive_link)
 - [Uncut live run](https://drive.google.com/file/d/1_V5kIAbJqrRqLaYTnMzdz4cjjswm8FlN/view?usp=drive_link)
 - [Narration and shot list](site/demo-script.md)
 
@@ -40,3 +40,4 @@ Review queue with source links
 ```
 
 The API runs server-side and keeps credentials out of the browser. A run starts when the user clicks the button. The activity view reports completed steps. Matching uses company and normalized title, so a renamed release can create a new row.
+
