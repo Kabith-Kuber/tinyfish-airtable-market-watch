@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill,Audio,Composition,Img,OffthreadVideo,Sequence,staticFile,useCurrentFrame} from 'remotion';
 import voice from './narration.json';
+import {Bookend} from './bookend';
 import beats from './beats.json';
 
 const accents=['#ffaf75','#77d6ee','#f7dc70','#aee4c2'];
@@ -15,28 +16,33 @@ const targets=[[.61,.68],[.12,.40],[.63,.72],[.48,.39],[.10,.46],[.31,.39],[.46,
 const clamp=(v:number,min:number,max:number)=>Math.max(min,Math.min(max,v));
 function Ink({i,cut,t}:{i:number;cut:number;t:number}){
  const f=useCurrentFrame();
- const accent=accents[(i+cut)%4];
- const label=words[i][cut===0?0:cut<3?1:2];
+ const theme=(i+cut)%3;
+ const paper=['#102b38','#ffe3aa','#b5e8e5'][theme];
+ const accent=['#72cfdb','#c76b40','#36898f'][theme];
+ const label=words[i][cut===0?0:cut===1?1:2];
  const n=label.length;
  const size=Math.min(290,2750/(n*.85));
- return <AbsoluteFill style={{background:'#102b38',color:'#fff5dc',justifyContent:'center',alignItems:'center',overflow:'hidden'}}>
+ return <AbsoluteFill style={{background:paper,color:theme===0?'#fff5dc':'#132d38',justifyContent:'center',alignItems:'center',overflow:'hidden'}}>
  <svg width="1920" height="1080" style={{position:'absolute',inset:0}} aria-hidden="true">
- {Array.from({length:28},(_,k)=>{const y=k*39-40;const wave=Math.sin((f+k)*.055)*95;return <path key={k} d={`M -180 ${y+wave} C 290 ${y-340+wave} 730 ${y+460-wave} 1120 ${y+20} S 1670 ${y-240+wave} 2110 ${y+125}`} fill="none" stroke={accent} opacity={.20+k*.007} strokeWidth={k%7===0?9:3}/>})}
+ {theme===1&&[0,1,2,3,4].map(j=><circle key={j} cx={1440-f*2} cy={420+f} r={90+j*155+t} fill='none' stroke={accent} strokeWidth={6+j} opacity={.35}/>)}
+ {theme===2&&[0,1,2,3,4].map(j=><path key={j} d={'M '+(-600+j*450+f*2)+' 1160 l 950 -1300'} stroke={accent} strokeWidth={80} opacity={.13}/>)}
+ {theme===0&&Array.from({length:28},(_,k)=>{const y=k*39-40;const wave=Math.sin((f+k)*.055)*95;return <path key={k} d={`M -180 ${y+wave} C 290 ${y-340+wave} 730 ${y+460-wave} 1120 ${y+20} S 1670 ${y-240+wave} 2110 ${y+125}`} fill="none" stroke={accent} opacity={.20+k*.007} strokeWidth={k%7===0?9:3}/>})}
  </svg>
- <div style={{position:'relative',fontWeight:950,fontSize:size,letterSpacing:-size*.065,whiteSpace:'pre',textShadow:'0 5px 0 #102b38',transform:'rotate('+((cut%2?1:-1)*1.6)+'deg)'}}>
+ <div style={{position:'relative',fontWeight:950,fontSize:size,letterSpacing:-size*.065,whiteSpace:'pre',textShadow:'none',transform:'rotate('+((cut%2?1:-1)*1.6)+'deg)'}}>
  {Array.from(label).map((c,k)=>{const p=clamp((t+4-k*9/n)/11,0,1);return <span key={k} style={{display:'inline-block',opacity:p,transform:'translateY('+((1-p)**2*85)+'px)'}}>{c}</span>})}</div>
  {i===14&&<Img src={staticFile('fish.svg')} style={{position:'absolute',width:120,left:250+f*8,top:690-40*Math.sin(f/15)}}/>}
- {i===15&&cut===4&&<div style={{fontSize:55,position:'absolute',top:758,background:'#102b38',padding:'8px 28px'}}>tinyfish-demo-gilt.vercel.app</div>}
+ {i===15&&cut===2&&<div style={{fontSize:55,position:'absolute',top:758,background:'#102b38',padding:'8px 28px'}}>tinyfish-demo-gilt.vercel.app</div>}
  </AbsoluteFill>
 }
 function Edit({i}:{i:number}){
  const f=useCurrentFrame();
- const cut=Math.min(4,Math.floor(f/22.5)), t=f-Math.ceil(cut*22.5);
- const type=(i<4||i>13)?[0,2,4].includes(cut):cut===2;
+ const cut=Math.min(2,Math.floor(f/37.5)), t=f-Math.ceil(cut*37.5);
+ const type=(i<4||i>13)?cut!==1:cut===1;
  const [x,y]=targets[i];
- const z=[1.7,2.5,2,2.9,2.12][cut]+t*.004;
+ const z=[1.04,1.18,1.30][cut]+t*.00065;
  const pos=(p:number,dim:number)=>clamp(dim*(.50-z*p),dim*(1-z),0);
  const caption=voice[i].text;
+ if(i===15)return <Bookend closing caption={caption}/>;
  return <AbsoluteFill style={{background:'#102b38',fontFamily:'Arial',overflow:'hidden'}}>
  {type?<Ink i={i} cut={cut} t={t}/>:<AbsoluteFill>
  <OffthreadVideo muted src={staticFile('current-run.mp4')} startFrom={starts[i]*30} style={{width:1920,height:1080,transformOrigin:'0 0',transform:`translate(${pos(x,1920)}px,${pos(y,1080)}px) scale(${z})`}}/>
@@ -47,3 +53,6 @@ function Edit({i}:{i:number}){
 }
 function Film(){return <AbsoluteFill>{voice.map((line,i)=>{const from=Math.round(i*112.5);return <Sequence key={i} from={from} durationInFrames={Math.round((i+1)*112.5)-from}><Edit i={i}/><Audio src={staticFile(line.file)}/></Sequence>})}<Audio src={staticFile('music-original.wav')} volume={.13}/></AbsoluteFill>}
 export const Current=()=> <Composition id="CurrentRun" component={Film} durationInFrames={1800} fps={30} width={1920} height={1080}/>;
+
+
+
