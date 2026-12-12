@@ -1,3 +1,13 @@
+# Current launch film
+
+The current public film is the 60-second `FastLaunch` composition in `src/fast-launch.tsx`. It uses original animated typography and workflow graphics, genuine captured execution highlights, and the lighter Kokoro `af_heart` voice. The current workspace has a newer aquatic progress design; the execution footage preserves the actual earlier run.
+
+```powershell
+npx remotion render src/index.tsx FastLaunch output/tinyfish-airtable-fast-launch.mp4 --codec=h264 --concurrency=4
+```
+
+The separate 88-second proof recording is unchanged. Older exports below are retained as previous versions.
+
 # Video source and rendering
 
 The public launch film is `../site/demo/tinyfish-airtable-demo.mp4`. The continuous proof recording is `../site/recording/tinyfish-airtable-uncut-run.mp4`; keep this proof separate and do not overwrite it during launch-film edits.

@@ -10,7 +10,7 @@ Product marketing teams need to move public product signals into a shared place 
 
 - [Market Watch home page and interactive workspace](https://tinyfish-demo-gilt.vercel.app/)
 - [Launch film and continuous execution proof](https://tinyfish-demo-gilt.vercel.app/demo.html)
-- [75-second launch film](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)
+- [60-second launch film](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)
 - [88-second uninterrupted proof](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)
 - [Narration transcript](site/demo-script.md)
 
@@ -52,7 +52,7 @@ The static front end is in `site/`. The root page is the landing page; `/home/` 
 - Thumbnail: [`site/demo/thumbnail.png`](site/demo/thumbnail.png)
 - Voiceover script: [`site/demo-script.md`](site/demo-script.md)
 
-The continuous recording is preserved as a separate file. Do not replace it with the edited film. The launch film is 75 seconds, 1920 × 1080, 30 fps, H.264 with AAC narration and music. The proof recording is 88 seconds, 1920 × 1080, 25 fps, at original speed.
+The continuous recording is preserved as a separate file. Do not replace it with the edited film. The launch film is 60 seconds, 1920 × 1080, 30 fps, H.264 with AAC narration and music. The proof recording is 88 seconds, 1920 × 1080, 25 fps, at original speed.
 
 ## Validate
 

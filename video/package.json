@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "studio": "remotion studio src/index.tsx",
-    "render:launch": "remotion render src/index.tsx LaunchFinal output/tinyfish-airtable-launch-1080p.mp4 --codec=h264",
+    "render:launch": "remotion render src/index.tsx FastLaunch output/tinyfish-airtable-fast-launch.mp4 --codec=h264",
     "still": "remotion still src/index.tsx MarketWatch stills/film-preview.png --frame=850",
     "render": "remotion render src/index.tsx MarketWatch tinyfish-airtable-partnership-demo.mp4 --codec=h264"
   },
