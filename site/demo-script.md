@@ -1,23 +1,20 @@
-# Market Watch · launch script and shot list
+# Market Watch · narration and shot list
 
-The main edit cuts every 1.25 seconds. The final line plays over the animated TinyFish × Airtable lockup. The caption stays through the cuts.
-
-| Start | Narration | Picture |
+| Start | On screen | Narration |
 |---|---|---|
-| 0.00s | The web changed. Did you catch it? | First release detail. Animated type → workspace → type. |
-| 3.75s | Another changelog. Another tab to refresh. | Changelog picker. Animated type → workspace → type. |
-| 7.50s | Which release actually belongs in your next briefing? | Release summary. Animated type → workspace → type. |
-| 11.25s | Give that question to a live web agent. | Research pipeline. Animated type → workspace → type. |
-| 15.00s | Pick Linear. One click starts the run. | Linear source control. Wide workspace → animated type → gentle detail crop. |
-| 18.75s | First, check what the team already has in Airtable. | Airtable stage. Wide workspace → animated type → gentle detail crop. |
-| 22.50s | TinyFish opens the live changelog and researches it autonomously. | TinyFish stage. Wide workspace → animated type → gentle detail crop. |
-| 26.25s | The feed updates as each step completes. No refreshing. | Activity feed. Wide workspace → animated type → gentle detail crop. |
-| 30.00s | First catch. Linear Documents, with the original release link. | Linear Documents detail. Wide workspace → animated type → gentle detail crop. |
-| 33.75s | Next up, bring your own key for Linear’s coding agent. | Bring your own key row. Wide workspace → animated type → gentle detail crop. |
-| 37.50s | And mobile diffs, straight from the same changelog. | Mobile Diffs row. Wide workspace → animated type → gentle detail crop. |
-| 41.25s | One source. Three releases. Each one cites its source. | Results queue. Wide workspace → animated type → gentle detail crop. |
-| 45.00s | Market Watch reads the saved fields back and checks for a match. | Airtable read-back receipt. Wide workspace → animated type → gentle detail crop. |
-| 48.75s | Here’s the actual Airtable record. Open it yourself. | Native Airtable record. Wide workspace → animated type → gentle detail crop. |
-| 52.50s | Now your team can brief from the evidence. | Native Airtable record. Animated type → workspace → type. |
-| 56.25s | Open Market Watch. Pick your changelog. Catch the next release. | Fish wake → assembling Airtable mark → joint logo lockup. |
-
+| 0.00s | The web changed. | Your competitor just shipped something. Would you catch it before your next team call? |
+| 3.97s | One more tab. | The answer is usually buried in another changelog, one more tab somebody has to refresh. |
+| 8.90s | Before the briefing. | Knowing what shipped is only half the job. Your team needs the original release, too. |
+| 13.37s | Enter TinyFish. | Market Watch gives that research job to TinyFish and sends the results straight to Airtable. |
+| 18.57s | Pick a source. | Choose the source you want to watch. For this run, we’re following Linear’s public changelog. |
+| 23.50s | Check the queue. | With one click, Market Watch checks Airtable for releases the team already has on file. |
+| 28.43s | Watch it work. | Then TinyFish visits the live page and pulls out the release titles, summaries, and source links. |
+| 34.13s | Follow the run. | You can follow the completed steps in the activity feed while the research runs. |
+| 38.30s | Linear Documents | Here’s the first result, Linear Documents. The original announcement is right there beside the summary. |
+| 43.77s | Bring your own key | The same run caught bring your own key, an update to Linear’s cloud coding agent. |
+| 48.17s | Mobile Diffs | It also picked up Mobile Diffs, so the mobile release makes it into the same briefing. |
+| 52.63s | Three releases. | That’s three releases from one changelog, each with a link your team can actually check. |
+| 57.23s | Verify the write. | Market Watch saves each update, reads it back, and checks that the saved fields match. |
+| 62.13s | Open the record. | Open the actual Airtable record and you can trace the summary all the way back to Linear. |
+| 66.83s | Bring the receipt. | Now anyone preparing the briefing can start with the release, the context, and the receipt. |
+| 71.60s | Run Market Watch. | Pick your changelog and run Market Watch. TinyFish finds the release. Airtable keeps the evidence. |

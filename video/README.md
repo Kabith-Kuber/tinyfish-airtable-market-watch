@@ -1,6 +1,6 @@
 # Current release
 
-The 60-second CurrentRun film uses the same production recording as the uninterrupted proof. Run the following commands from video after npm ci.
+The 78-second CurrentRun film uses the same production recording as the uninterrupted proof. Run the following commands from video after npm ci.
 
     Copy-Item ../site/recording/tinyfish-airtable-uncut-run.mp4 public/current-run.mp4
     npx remotion render src/index.tsx CurrentRun output/current.mp4 --codec=h264

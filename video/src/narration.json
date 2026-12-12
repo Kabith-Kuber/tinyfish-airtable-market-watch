@@ -1,98 +1,98 @@
 [
   {
     "start": 0.0,
-    "text": "The web changed. Did you catch it?",
+    "text": "Your competitor just shipped something. Would you catch it before your next team call?",
     "file": "voiceover/01.wav",
-    "seconds": 1.92
+    "seconds": 3.7333333333333334
   },
   {
-    "start": 3.75,
-    "text": "Another changelog. Another tab to refresh.",
+    "start": 3.966666666666667,
+    "text": "The answer is usually buried in another changelog, one more tab somebody has to refresh.",
     "file": "voiceover/02.wav",
-    "seconds": 2.517333333333333
+    "seconds": 4.672
   },
   {
-    "start": 7.5,
-    "text": "Which release actually belongs in your next briefing?",
+    "start": 8.9,
+    "text": "Knowing what shipped is only half the job. Your team needs the original release, too.",
     "file": "voiceover/03.wav",
-    "seconds": 2.816
+    "seconds": 4.224
   },
   {
-    "start": 11.25,
-    "text": "Give that question to a live web agent.",
+    "start": 13.366666666666667,
+    "text": "Market Watch gives that research job to TinyFish and sends the results straight to Airtable.",
     "file": "voiceover/04.wav",
-    "seconds": 2.304
+    "seconds": 4.949333333333334
   },
   {
-    "start": 15.0,
-    "text": "Pick Linear. One click starts the run.",
+    "start": 18.566666666666666,
+    "text": "Choose the source you want to watch. For this run, we\u2019re following Linear\u2019s public changelog.",
     "file": "voiceover/05.wav",
-    "seconds": 2.112
+    "seconds": 4.672
   },
   {
-    "start": 18.75,
-    "text": "First, check what the team already has in Airtable.",
+    "start": 23.5,
+    "text": "With one click, Market Watch checks Airtable for releases the team already has on file.",
     "file": "voiceover/06.wav",
-    "seconds": 2.624
+    "seconds": 4.672
   },
   {
-    "start": 22.5,
-    "text": "TinyFish opens the live changelog and researches it autonomously.",
+    "start": 28.433333333333334,
+    "text": "Then TinyFish visits the live page and pulls out the release titles, summaries, and source links.",
     "file": "voiceover/07.wav",
-    "seconds": 3.60425
+    "seconds": 5.461333333333333
   },
   {
-    "start": 26.25,
-    "text": "The feed updates as each step completes. No refreshing.",
+    "start": 34.13333333333333,
+    "text": "You can follow the completed steps in the activity feed while the research runs.",
     "file": "voiceover/08.wav",
-    "seconds": 3.1786666666666665
+    "seconds": 3.904
   },
   {
-    "start": 30.0,
-    "text": "First catch. Linear Documents, with the original release link.",
+    "start": 38.3,
+    "text": "Here\u2019s the first result, Linear Documents. The original announcement is right there beside the summary.",
     "file": "voiceover/09.wav",
-    "seconds": 3.562666666666667
+    "seconds": 5.205333333333333
   },
   {
-    "start": 33.75,
-    "text": "Next up, bring your own key for Linear\u2019s coding agent.",
+    "start": 43.766666666666666,
+    "text": "The same run caught bring your own key, an update to Linear\u2019s cloud coding agent.",
     "file": "voiceover/10.wav",
-    "seconds": 2.986666666666667
+    "seconds": 4.16
   },
   {
-    "start": 37.5,
-    "text": "And mobile diffs, straight from the same changelog.",
+    "start": 48.166666666666664,
+    "text": "It also picked up Mobile Diffs, so the mobile release makes it into the same briefing.",
     "file": "voiceover/11.wav",
-    "seconds": 2.688
+    "seconds": 4.224
   },
   {
-    "start": 41.25,
-    "text": "One source. Three releases. Each one cites its source.",
+    "start": 52.63333333333333,
+    "text": "That\u2019s three releases from one changelog, each with a link your team can actually check.",
     "file": "voiceover/12.wav",
-    "seconds": 3.2213333333333334
+    "seconds": 4.352
   },
   {
-    "start": 45.0,
-    "text": "Market Watch reads the saved fields back and checks for a match.",
+    "start": 57.233333333333334,
+    "text": "Market Watch saves each update, reads it back, and checks that the saved fields match.",
     "file": "voiceover/13.wav",
-    "seconds": 3.584
+    "seconds": 4.650666666666667
   },
   {
-    "start": 48.75,
-    "text": "Here\u2019s the actual Airtable record. Open it yourself.",
+    "start": 62.13333333333333,
+    "text": "Open the actual Airtable record and you can trace the summary all the way back to Linear.",
     "file": "voiceover/14.wav",
-    "seconds": 2.986666666666667
+    "seconds": 4.437333333333333
   },
   {
-    "start": 52.5,
-    "text": "Now your team can brief from the evidence.",
+    "start": 66.83333333333333,
+    "text": "Now anyone preparing the briefing can start with the release, the context, and the receipt.",
     "file": "voiceover/15.wav",
-    "seconds": 2.048
+    "seconds": 4.522666666666667
   },
   {
-    "start": 56.25,
-    "text": "Open Market Watch. Pick your changelog. Catch the next release.",
+    "start": 71.6,
+    "text": "Pick your changelog and run Market Watch. TinyFish finds the release. Airtable keeps the evidence.",
     "file": "voiceover/16.wav",
-    "seconds": 3.604125
+    "seconds": 5.418666666666667
   }
 ]

@@ -2,7 +2,7 @@
 
 What did a competitor ship before your next team call? Market Watch sends TinyFish to a public changelog and brings the releases back to an Airtable review queue. Each entry includes a summary and the original source. This independent integration was built by Kabith Kuber.
 
-**[Open the workspace](https://tinyfish-demo-gilt.vercel.app/home/)** · **[Watch the 60-second demo](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)** · **[Watch the whole run, uncut](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)**
+**[Open the workspace](https://tinyfish-demo-gilt.vercel.app/home/)** · **[Watch the 78-second demo](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)** · **[Watch the whole run, uncut](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)**
 
 ## Why I picked Airtable
 

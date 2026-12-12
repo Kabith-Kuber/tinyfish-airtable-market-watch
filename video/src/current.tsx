@@ -19,7 +19,7 @@ function Ink({i,cut,t}:{i:number;cut:number;t:number}){
  const theme=(i+cut)%3;
  const paper=['#102b38','#ffe3aa','#b5e8e5'][theme];
  const accent=['#72cfdb','#c76b40','#36898f'][theme];
- const label=words[i][cut===0?0:cut===1?1:2];
+ const label=String(beats[i][0]);
  const n=label.length;
  const size=Math.min(290,2750/(n*.85));
  return <AbsoluteFill style={{background:paper,color:theme===0?'#fff5dc':'#132d38',justifyContent:'center',alignItems:'center',overflow:'hidden'}}>
@@ -36,10 +36,10 @@ function Ink({i,cut,t}:{i:number;cut:number;t:number}){
 }
 function Edit({i}:{i:number}){
  const f=useCurrentFrame();
- const cut=Math.min(2,Math.floor(f/37.5)), t=f-Math.ceil(cut*37.5);
- const type=(i<4||i>13)?cut!==1:cut===1;
+ const cut=i<4||i>13?2:0, t=f;
+ const type=i<4||i===14;
  const [x,y]=targets[i];
- const z=[1.04,1.18,1.30][cut]+t*.00065;
+ const z=[1.04,1.18,1.18][cut]+t*.00055;
  const pos=(p:number,dim:number)=>clamp(dim*(.50-z*p),dim*(1-z),0);
  const caption=voice[i].text;
  if(i===15)return <Bookend closing caption={caption}/>;
@@ -51,8 +51,11 @@ function Edit({i}:{i:number}){
  <div style={{position:'absolute',bottom:42,alignSelf:'center',background:'#102633',color:'white',borderLeft:'8px solid '+accents[i%4],padding:'12px 26px',fontWeight:650,fontSize:40}}>{caption}</div>
  </AbsoluteFill>
 }
-function Film(){return <AbsoluteFill>{voice.map((line,i)=>{const from=Math.round(i*112.5);return <Sequence key={i} from={from} durationInFrames={Math.round((i+1)*112.5)-from}><Edit i={i}/><Audio src={staticFile(line.file)}/></Sequence>})}<Audio src={staticFile('music-original.wav')} volume={.13}/></AbsoluteFill>}
-export const Current=()=> <Composition id="CurrentRun" component={Film} durationInFrames={1800} fps={30} width={1920} height={1080}/>;
+const endFrame=Math.ceil((voice.at(-1)!.start+voice.at(-1)!.seconds)*30)+15;
+function Film(){return <AbsoluteFill>{voice.map((line,i)=>{const from=Math.round(line.start*30);return <Sequence key={i} from={from} durationInFrames={(i+1<voice.length?Math.round(voice[i+1].start*30):Math.ceil((line.start+line.seconds+.55)*30))-from}><Edit i={i}/><Audio src={staticFile(line.file)}/></Sequence>})}<Audio src={staticFile('music-original.wav')} loop volume={.13}/></AbsoluteFill>}
+export const Current=()=> <Composition id="CurrentRun" component={Film} durationInFrames={Math.ceil((voice[15].start+voice[15].seconds+.55)*30)} fps={30} width={1920} height={1080}/>;
+
+
 
 
 

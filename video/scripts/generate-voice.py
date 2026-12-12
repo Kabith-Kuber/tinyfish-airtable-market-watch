@@ -14,19 +14,13 @@ model.sess.run=corrected_run
 beats=json.loads((root/'src/beats.json').read_text(encoding='utf-8-sig'))
 out=root/'public/voiceover'
 manifest=[]
+start_frame=0
 for i,(_,words,_,_) in enumerate(beats):
- audio,rate=model.create(words,voice='af_bella',speed=1.13)
- if len(audio)/rate>3.64:
-  import subprocess
-  import tempfile
-  with tempfile.TemporaryDirectory() as tmp:
-   raw=Path(tmp)/'raw.wav'
-   short=Path(tmp)/'short.wav'
-   sf.write(raw,audio,rate)
-   subprocess.run(['ffmpeg','-loglevel','error','-i',str(raw),'-af',f'atempo={len(audio)/rate/3.60}',str(short)],check=True)
-   audio,rate=sf.read(short)
+ audio,rate=model.create(words,voice='af_bella',speed=1.23)
  file=out/f'{i+1:02d}.wav'
  sf.write(file,audio,rate)
- manifest.append(dict(start=i*3.75,text=words,file=f'voiceover/{file.name}',seconds=len(audio)/rate))
+ manifest.append(dict(start=start_frame/30,text=words,file=f'voiceover/{file.name}',seconds=len(audio)/rate))
+ start_frame+=int(np.ceil(len(audio)/rate*30))+7
  print(i+1,flush=True)
 (root/'src/narration.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
+

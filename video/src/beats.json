@@ -1,18 +1,98 @@
 [
-["The web changed.","The web changed. Did you catch it?","Punch into the hook as the fish crosses the frame.",0],
-["One more tab.","Another changelog. Another tab to refresh.","Two source names slide into a stack.",0],
-["Before the briefing.","Which release actually belongs in your next briefing?","Sweep the stack aside with the briefing question.",0],
-["Enter TinyFish.","Give that question to a live web agent.","Fish crosses a bold TinyFish title.",0],
-["Pick a source.","Pick Linear. One click starts the run.","Cut to the recorded source selection.",5],
-["Check the queue.","First, check what the team already has in Airtable.","Push in on the workspace during startup.",7],
-["Watch it work.","TinyFish opens the live changelog and researches it autonomously.","Pan into the real activity feed.",11],
-["Follow the run.","The feed updates as each step completes. No refreshing.","Track the recorded research state.",19],
-["Linear Documents","First catch. Linear Documents, with the original release link.","Reveal the first source citation over the results.",96],
-["Bring your own key","Next up, bring your own key for Linear’s coding agent.","Match cut to the second cited release.",99],
-["Mobile Diffs","And mobile diffs, straight from the same changelog.","Slide in the third release citation.",102],
-["Three releases.","One source. Three releases. Each one cites its source.","Count the three releases over the review queue.",100],
-["Verify the write.","Market Watch reads the saved fields back and checks for a match.","Punch into the read-back receipt.",107],
-["Open the record.","Here’s the actual Airtable record. Open it yourself.","Cut directly to the native Airtable detail view.",125],
-["Bring the receipt.","Now your team can brief from the evidence.","The fish draws a three-color wake into the logo pairing.",0],
-["Run Market Watch.","Open Market Watch. Pick your changelog. Catch the next release.","Assemble the Airtable mark and reveal the workspace URL.",0]
+  [
+    "The web changed.",
+    "Your competitor just shipped something. Would you catch it before your next team call?",
+    "Punch into the hook as the fish crosses the frame.",
+    0
+  ],
+  [
+    "One more tab.",
+    "The answer is usually buried in another changelog, one more tab somebody has to refresh.",
+    "Two source names slide into a stack.",
+    0
+  ],
+  [
+    "Before the briefing.",
+    "Knowing what shipped is only half the job. Your team needs the original release, too.",
+    "Sweep the stack aside with the briefing question.",
+    0
+  ],
+  [
+    "Enter TinyFish.",
+    "Market Watch gives that research job to TinyFish and sends the results straight to Airtable.",
+    "Fish crosses a bold TinyFish title.",
+    0
+  ],
+  [
+    "Pick a source.",
+    "Choose the source you want to watch. For this run, we’re following Linear’s public changelog.",
+    "Cut to the recorded source selection.",
+    5
+  ],
+  [
+    "Check the queue.",
+    "With one click, Market Watch checks Airtable for releases the team already has on file.",
+    "Push in on the workspace during startup.",
+    7
+  ],
+  [
+    "Watch it work.",
+    "Then TinyFish visits the live page and pulls out the release titles, summaries, and source links.",
+    "Pan into the real activity feed.",
+    11
+  ],
+  [
+    "Follow the run.",
+    "You can follow the completed steps in the activity feed while the research runs.",
+    "Track the recorded research state.",
+    19
+  ],
+  [
+    "Linear Documents",
+    "Here’s the first result, Linear Documents. The original announcement is right there beside the summary.",
+    "Reveal the first source citation over the results.",
+    96
+  ],
+  [
+    "Bring your own key",
+    "The same run caught bring your own key, an update to Linear’s cloud coding agent.",
+    "Match cut to the second cited release.",
+    99
+  ],
+  [
+    "Mobile Diffs",
+    "It also picked up Mobile Diffs, so the mobile release makes it into the same briefing.",
+    "Slide in the third release citation.",
+    102
+  ],
+  [
+    "Three releases.",
+    "That’s three releases from one changelog, each with a link your team can actually check.",
+    "Count the three releases over the review queue.",
+    100
+  ],
+  [
+    "Verify the write.",
+    "Market Watch saves each update, reads it back, and checks that the saved fields match.",
+    "Punch into the read-back receipt.",
+    107
+  ],
+  [
+    "Open the record.",
+    "Open the actual Airtable record and you can trace the summary all the way back to Linear.",
+    "Cut directly to the native Airtable detail view.",
+    125
+  ],
+  [
+    "Bring the receipt.",
+    "Now anyone preparing the briefing can start with the release, the context, and the receipt.",
+    "The fish draws a three-color wake into the logo pairing.",
+    0
+  ],
+  [
+    "Run Market Watch.",
+    "Pick your changelog and run Market Watch. TinyFish finds the release. Airtable keeps the evidence.",
+    "Assemble the Airtable mark and reveal the workspace URL.",
+    0
+  ]
 ]
