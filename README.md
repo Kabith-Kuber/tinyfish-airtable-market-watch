@@ -11,7 +11,11 @@ TinyFish researches a public product changelog. Market Watch saves the releases 
 
 ## Why Airtable
 
-A product team needs a shared place to review competitor releases before a briefing. TinyFish gathers updates from the live web. Airtable holds the source-linked queue the team can inspect and use.
+I picked Airtable because the research has a clear destination in a team's everyday workflow. A product marketer preparing a competitive briefing needs to find recent launches, understand what changed, and keep the original announcement close enough to check. Collecting those details into a shared base gives the team a common starting point for deciding which releases matter.
+
+TinyFish handles the live-web research. Market Watch turns its results into Airtable records containing the release title, summary, and source link. It matches existing entries before writing, then reads the saved fields back to check that the record contains what the research returned. The filmed example takes three Linear releases through that process.
+
+The partnership opportunity is to connect public-web discovery with a workspace customers already use. For TinyFish, this demonstrates a concrete use case for product marketing and competitive research. For Airtable users, it offers a way to bring outside information into their base with less manual copying. The customer outcome is a reviewable queue of releases that can support a team briefing, with evidence attached to each entry.
 
 ## Run locally
 
