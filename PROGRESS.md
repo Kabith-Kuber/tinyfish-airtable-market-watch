@@ -8,4 +8,4 @@
 - Redesigned the launch-film page to present the edited 75-second product story separately from the untouched 88-second uncut proof recording. Added a timed optional voiceover script.
 - Added responsive and reduced-motion refinements. Updated the README, submission links, and recording locations.
 
-The most recent local saved evidence contains three real Linear product updates, read back from Airtable. The hosted API should be revalidated after deployment. See `site/evidence.json` for the checked example and `evidence/live-run.json` for the local runner's latest evidence.
+The production run completed with three real Linear product updates and three Airtable read-back verifications. The hosted API streamed each actual integration milestone. See `site/evidence.json` for the committed example and `evidence/live-run.json` for the local runner's latest evidence.

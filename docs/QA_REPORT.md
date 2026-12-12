@@ -21,6 +21,9 @@
 - Airtable remains named `Pricing Intelligence` from the earlier setup, even though the data now represents product launches. The README makes this visible; renaming the remote table would require changing Airtable schema and deployment configuration.
 - The shared Airtable grid may also include older rows. The edited film focuses on current, source-linked product records; the app does not hide or delete existing data.
 
-## Final deployment check
+## Production deployment check
 
-Pending: build and deploy the new landing page/API, confirm root and media routes return HTTP 200, confirm `/api/state` reports server configuration without exposing secrets, and execute one real hosted Linear run to verify streamed events and Airtable read-back.
+- Production deployment is live at `https://tinyfish-demo-gilt.vercel.app/`.
+- `/`, `/home/`, `/demo.html`, both video assets, and `/api/state` returned HTTP 200. The hosted state reports `configured=true`; it returns status only, not credential values.
+- One genuine hosted Linear run completed through Vercel. The browser API streamed Airtable read, TinyFish research, three extracted updates, three Airtable writes, and three read-back verifications. The final response marked all three records verified.
+- The separate 88-second proof recording's SHA-256 remained `66F12EAFC638D982247EF3342AF690D89DB73CAA5249BF595F300F3D153AE194`; it was not edited or overwritten.
