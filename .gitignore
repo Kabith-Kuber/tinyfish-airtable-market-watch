@@ -25,3 +25,7 @@ video/*.mp4
 
 .vercel
 .env*
+
+video/models/
+
+video/output/tinyfish-airtable-launch-mixed.mp4

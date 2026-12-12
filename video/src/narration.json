@@ -1,0 +1,56 @@
+[
+  {
+    "start": 0,
+    "text": "Your competitors shipped. Did your team notice?",
+    "file": "voiceover/01.wav",
+    "seconds": 2.82
+  },
+  {
+    "start": 4,
+    "text": "Release notes are public. Turning them into a useful team record still takes work.",
+    "file": "voiceover/02.wav",
+    "seconds": 4.93
+  },
+  {
+    "start": 10,
+    "text": "Meet Market Watch, powered by TinyFish and Airtable.",
+    "file": "voiceover/03.wav",
+    "seconds": 3.73
+  },
+  {
+    "start": 15,
+    "text": "Choose Linear, Asana, or both. Then start a live research run.",
+    "file": "voiceover/04.wav",
+    "seconds": 4.35
+  },
+  {
+    "start": 22,
+    "text": "TinyFish visits the selected changelogs and brings back the release, date, summary, and original source.",
+    "file": "voiceover/05.wav",
+    "seconds": 6.42
+  },
+  {
+    "start": 33,
+    "text": "The app checks the fields, matches existing entries, and writes each update into Airtable.",
+    "file": "voiceover/06.wav",
+    "seconds": 5.63
+  },
+  {
+    "start": 44,
+    "text": "Then it reads the saved record back. Only a matching result earns the verification receipt.",
+    "file": "voiceover/07.wav",
+    "seconds": 5.53
+  },
+  {
+    "start": 55,
+    "text": "Now your team has a source-linked review queue, ready to inspect and share.",
+    "file": "voiceover/08.wav",
+    "seconds": 4.39
+  },
+  {
+    "start": 65,
+    "text": "The web keeps moving. Your team stays in the loop.",
+    "file": "voiceover/09.wav",
+    "seconds": 3.01
+  }
+]

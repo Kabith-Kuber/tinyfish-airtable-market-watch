@@ -1,5 +1,6 @@
 import React from 'react';
-import {AbsoluteFill, Composition, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Composition, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import narration from './narration.json';
 
 const ink = '#123b47';
 const aqua = '#5bb5c9';
@@ -43,6 +44,8 @@ const Closing: React.FC = () => {
 
 export const LaunchFinal: React.FC = () => <AbsoluteFill>
   <OffthreadVideo src={staticFile('launch-base.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+  <Audio src={staticFile('music-original.wav')} volume={0.14}/>
+  {narration.map((line, index) => <Sequence key={index} from={Math.round(line.start * 30)} name={`Narration ${index + 1}`}><Audio src={staticFile(line.file)} volume={1.2}/></Sequence>)}
   <Sequence from={68 * 30} durationInFrames={7 * 30} name="Animated waterline close"><Closing/></Sequence>
 </AbsoluteFill>;
 

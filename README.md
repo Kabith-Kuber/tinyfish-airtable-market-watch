@@ -14,7 +14,7 @@ Product marketing teams need to move public product signals into a shared place 
 - [88-second uninterrupted proof](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)
 - [Voiceover script](site/demo-script.md)
 
-The launch film is an edited story cut. The continuous proof is a separate, uncut screen recording of the execution. The home page embeds the interactive workspace; choose Linear and/or Asana, then start a live run. A hosted run streams real completed server events and returns the actual Airtable records when finished. The live API requires the deployment's server-side credentials.
+The launch film is a narrated, edited story cut with an original music bed. The continuous proof is a separate, uncut screen recording of the execution. The home page embeds the interactive workspace; choose Linear and/or Asana, then start a live run. A hosted run streams real completed server events and returns the actual Airtable records when finished. The live API requires the deployment's server-side credentials.
 
 ## Run locally
 
@@ -52,7 +52,7 @@ The static front end is in `site/`. The root page is the landing page; `/home/` 
 - Thumbnail: [`site/demo/thumbnail.png`](site/demo/thumbnail.png)
 - Voiceover script: [`site/demo-script.md`](site/demo-script.md)
 
-The continuous recording is preserved as a separate file. Do not replace it with the edited film. The launch film is 75 seconds, 1920 × 1080, 30 fps, H.264. The proof recording is 88 seconds, 1920 × 1080, 25 fps, at original speed.
+The continuous recording is preserved as a separate file. Do not replace it with the edited film. The launch film is 75 seconds, 1920 × 1080, 30 fps, H.264 with AAC narration and music. The proof recording is 88 seconds, 1920 × 1080, 25 fps, at original speed.
 
 ## Validate
 
