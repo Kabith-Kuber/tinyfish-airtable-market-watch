@@ -1,20 +1,22 @@
 # Market Watch · launch script and shot list
 
-| Time | Narration | Screen |
+Each narration line spans five shots. Cuts land every 22 or 23 frames at 30 fps. The caption stays through the cuts.
+
+| Start | Narration | Picture |
 |---|---|---|
-| 0:00.00–0:03.75 | The web changed. Did you catch it? | Punch into the hook as the fish crosses the frame. |
-| 0:03.75–0:07.50 | Another changelog. Another tab to refresh. | Two source names slide into a stack. |
-| 0:07.50–0:11.25 | Which release actually belongs in your next briefing? | Sweep the stack aside with the briefing question. |
-| 0:11.25–0:15.00 | Give that question to a live web agent. | Fish crosses a bold TinyFish title. |
-| 0:15.00–0:18.75 | Pick Linear. One click starts the run. | Cut to the recorded source selection. |
-| 0:18.75–0:22.50 | First, check what the team already has in Airtable. | Push in on the workspace during startup. |
-| 0:22.50–0:26.25 | TinyFish opens the live changelog and researches it autonomously. | Pan into the real activity feed. |
-| 0:26.25–0:30.00 | The feed updates as each step completes. No refreshing. | Track the recorded research state. |
-| 0:30.00–0:33.75 | First catch. Linear Documents, with the original release link. | Reveal the first source citation over the results. |
-| 0:33.75–0:37.50 | Next up, bring your own key for Linear’s coding agent. | Match cut to the second cited release. |
-| 0:37.50–0:41.25 | And mobile diffs, straight from the same changelog. | Slide in the third release citation. |
-| 0:41.25–0:45.00 | One source. Three releases. Each one cites its source. | Count the three releases over the review queue. |
-| 0:45.00–0:48.75 | Market Watch reads the saved fields back and checks for a match. | Punch into the read-back receipt. |
-| 0:48.75–0:52.50 | Here’s the actual Airtable record. Open it yourself. | Cut directly to the native Airtable detail view. |
-| 0:52.50–0:56.25 | Now your team can brief from the evidence. | The fish draws a three-color wake into the logo pairing. |
-| 0:56.25–1:00.00 | Open Market Watch. Pick your changelog. Catch the next release. | Assemble the Airtable mark and reveal the workspace URL. |
+| 0.00s | The web changed. Did you catch it? | First release detail. Animated type → detail → type → tighter detail → type. |
+| 3.75s | Another changelog. Another tab to refresh. | Changelog picker. Animated type → detail → type → tighter detail → type. |
+| 7.50s | Which release actually belongs in your next briefing? | Release summary. Animated type → detail → type → tighter detail → type. |
+| 11.25s | Give that question to a live web agent. | Research pipeline. Animated type → detail → type → tighter detail → type. |
+| 15.00s | Pick Linear. One click starts the run. | Linear source control. Establish → punch in → animated type → tight detail → pull back. |
+| 18.75s | First, check what the team already has in Airtable. | Airtable stage. Establish → punch in → animated type → tight detail → pull back. |
+| 22.50s | TinyFish opens the live changelog and researches it autonomously. | TinyFish stage. Establish → punch in → animated type → tight detail → pull back. |
+| 26.25s | The feed updates as each step completes. No refreshing. | Activity feed. Establish → punch in → animated type → tight detail → pull back. |
+| 30.00s | First catch. Linear Documents, with the original release link. | Linear Documents detail. Establish → punch in → animated type → tight detail → pull back. |
+| 33.75s | Next up, bring your own key for Linear’s coding agent. | Bring your own key row. Establish → punch in → animated type → tight detail → pull back. |
+| 37.50s | And mobile diffs, straight from the same changelog. | Mobile Diffs row. Establish → punch in → animated type → tight detail → pull back. |
+| 41.25s | One source. Three releases. Each one cites its source. | Results queue. Establish → punch in → animated type → tight detail → pull back. |
+| 45.00s | Market Watch reads the saved fields back and checks for a match. | Airtable read-back receipt. Establish → punch in → animated type → tight detail → pull back. |
+| 48.75s | Here’s the actual Airtable record. Open it yourself. | Native Airtable record. Establish → punch in → animated type → tight detail → pull back. |
+| 52.50s | Now your team can brief from the evidence. | Native Airtable record. Animated type → detail → type → tighter detail → type. |
+| 56.25s | Open Market Watch. Pick your changelog. Catch the next release. | Workspace source picker. Animated type → detail → type → tighter detail → type. |
