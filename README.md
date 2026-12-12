@@ -12,7 +12,7 @@ Product marketing teams need to move public product signals into a shared place 
 - [Launch film and continuous execution proof](https://tinyfish-demo-gilt.vercel.app/demo.html)
 - [75-second launch film](https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4)
 - [88-second uninterrupted proof](https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4)
-- [Voiceover script](site/demo-script.md)
+- [Narration transcript](site/demo-script.md)
 
 The launch film is a narrated, edited story cut with an original music bed. The continuous proof is a separate, uncut screen recording of the execution. The home page embeds the interactive workspace; choose Linear and/or Asana, then start a live run. A hosted run streams real completed server events and returns the actual Airtable records when finished. The live API requires the deployment's server-side credentials.
 
@@ -60,11 +60,13 @@ The continuous recording is preserved as a separate file. Do not replace it with
 node --check run.mjs
 node --check server.mjs
 node --check site/app.js
-node --check site/api/run.mjs
-node --check site/api/state.mjs
+node --check api/run.mjs
+node --check api/state.mjs
 node tests/integration.mjs
 node tests/browser.mjs
 ```
+
+The current launch film includes locally generated narration and an original music bed. Its additional 4K/60 export is an upscale of the native 1080p/30 film; the vertical export is letterboxed for interface legibility. The editable source, export commands, audio provenance, and limitations are in [`video/README.md`](video/README.md) and [`video/ASSETS_AND_LICENSES.md`](video/ASSETS_AND_LICENSES.md).
 
 The browser checks require Playwright (`npm install --no-save playwright`, then `npx playwright install chromium`). The application uses Node built-ins and static HTML/CSS/JS. Video source and Remotion commands are documented in [`video/README.md`](video/README.md).
 
