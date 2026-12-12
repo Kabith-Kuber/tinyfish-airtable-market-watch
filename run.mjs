@@ -32,6 +32,6 @@ export async function runIntegration(selected=['Linear'],emit=()=>{}){
  const record={...update,recordId:saved.id,verified:true,action:old?'updated':'created',checked_at:checked,fields:readback.fields};records.push(record);existing.push(readback);emit({stage:'verified',record,message:`Read-back verified: ${update.title}`});
  }
  const evidence={started_at,completed_at:new Date().toISOString(),task:'Competitor product update monitoring',sources:active,tinyfish_status:'COMPLETED',updates,records,base_id:env.AIRTABLE_BASE_ID,table_name:env.AIRTABLE_TABLE_NAME||'Pricing Intelligence'};
- fs.writeFileSync(path.join(root,'evidence/live-run.json'),JSON.stringify(evidence,null,2));return evidence;
+ if(!process.env.VERCEL){fs.mkdirSync(path.join(root,'evidence'),{recursive:true});fs.writeFileSync(path.join(root,'evidence/live-run.json'),JSON.stringify(evidence,null,2));}return evidence;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){runIntegration(process.argv.slice(2).length?process.argv.slice(2):['Linear'],e=>console.log(e.message)).then(x=>console.log(`Verified ${x.records.length} records`)).catch(e=>{console.error(e.message);process.exitCode=1})}

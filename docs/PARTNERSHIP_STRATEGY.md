@@ -1,9 +1,17 @@
-# Why Airtable
+# Partnership concept — Airtable
 
-**User problem.** Airtable teams maintain competitive pricing, vendor, and market trackers, but public website facts change faster than manually updated tables. The recurring work is reading the current page, extracting comparable values, and writing trustworthy, source-linked records.
+**Status:** Independent proposal; not an announced partnership.
 
-**Integration thesis.** TinyFish supplies live-web navigation and structured extraction. Airtable provides the shared, editable working surface. This demo shows a pricing intelligence workflow: four plans are extracted from Notion's current pricing page, validated, upserted, and read back. A source URL and timestamp are preserved in each record's notes.
+## Why this pairing could work
 
-**Value to Airtable.** A useful example for teams already working in a base, with fewer manual copy steps and a reviewable source. **Value to TinyFish.** A concrete destination that turns agent output into working records and exposes the importance of live-web access. **Launch angle.** “From live pages to working records.”
+Product marketers track competitor launches across public changelogs, then have to copy useful updates into a shared planning tool. TinyFish can research those live web pages and return structured release details. Airtable can hold the shared, editable records where a team tags, assigns, and discusses what the changes mean.
 
-This is an independent proposal, not an official partnership. A production partnership would need a richer Airtable schema, OAuth or scoped token provisioning, permission review, scheduled runs, and record-level change history. The current prototype proves the core handoff without claiming those features.
+The demo makes the value concrete: it reads the existing table, researches Linear and Asana release notes, retains each original source, writes the records, and reads them back before marking them verified.
+
+## Suggested starting point
+
+Begin with one team and a short list of release-note pages. Let the team review results and source links, then tune the fields and matching rules before broadening monitoring. Track useful records per run, duplicate reduction, source-link validity, read-back success, and the time from public release to team review. These are proposed evaluation measures, not measured results.
+
+## Product boundaries
+
+This prototype does not claim official support or a live browser view. The TinyFish request is synchronous. The shared Airtable table still uses the legacy name `Pricing Intelligence`; a production rollout should rename it and give dates, sources, status, and owner typed fields rather than storing all context in one Notes cell.

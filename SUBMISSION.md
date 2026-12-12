@@ -1,15 +1,17 @@
-# TinyFish growth bounty — partner integration
+# TinyFish growth bounty — proposed partner integration
 
-**Candidate:** Kabith Kuber  
-**Concept:** Market Watch, an independent TinyFish × Airtable integration  
-**Why this partner:** Airtable users maintain shared market research, while TinyFish can inspect current public websites and return structured facts for those records.
+**Candidate:** Kabith Kuber
+**Product concept:** Market Watch, an independent TinyFish × Airtable integration
+**Use case:** Monitor public product changelogs, retain original links, and write verified release records into a shared Airtable review queue.
 
 | Deliverable | Link |
 |---|---|
-| Interactive demo / saved run | https://tinyfish-demo-gilt.vercel.app/ |
-| Launch film | https://tinyfish-demo-gilt.vercel.app/film.html |
-| Uncut proof | https://tinyfish-demo-gilt.vercel.app/proof.mp4 |
-| Public Airtable output | https://airtable.com/appjPRqyCQLBs8v2G/shratIpA0Zi2CyKqs |
-| Repository | https://github.com/Kabith-Kuber/tinyfish-airtable-market-watch |
+| Interactive home page + live workspace | https://tinyfish-demo-gilt.vercel.app/ |
+| Launch film and continuous proof page | https://tinyfish-demo-gilt.vercel.app/demo.html |
+| 75-second edited launch film | https://tinyfish-demo-gilt.vercel.app/demo/tinyfish-airtable-demo.mp4 |
+| Separate 88-second uninterrupted recording | https://tinyfish-demo-gilt.vercel.app/recording/tinyfish-airtable-uncut-run.mp4 |
+| Voiceover script | https://tinyfish-demo-gilt.vercel.app/demo-script.md |
+| Repository and run instructions | https://github.com/Kabith-Kuber/tinyfish-airtable-market-watch |
+| Public Airtable view | https://airtable.com/appjPRqyCQLBs8v2G/shratIpA0Zi2CyKqs |
 
-The hosted page is a saved-run replay; the credentialed fresh-run interface works locally with the README setup. The uncut recording includes the genuine wait. The edited launch film labels 1.36× footage.
+The edited film is the concise product story. The continuous recording separately shows the real execution without cuts or acceleration. The site streams actual integration milestones and displays the returned records and read-back checks. This is a proposed integration concept; neither company has announced or endorsed it.

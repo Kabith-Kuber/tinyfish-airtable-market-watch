@@ -15,6 +15,6 @@ http.createServer(async(req,res)=>{try{
  }
  if(url.pathname==='/api/evidence')return json(res,200,latest());
  if(req.method!=='GET')return json(res,405,{error:'Method not allowed'});
- const file=path.resolve(site,url.pathname==='/'?'index.html':decodeURIComponent(url.pathname.slice(1)));if(!file.startsWith(site+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile())return json(res,404,{error:'Not found'});
+ const relative=url.pathname==='/'?'index.html':(['/home','/home/'].includes(url.pathname)?'home/index.html':decodeURIComponent(url.pathname.slice(1)));const file=path.resolve(site,relative);if(!file.startsWith(site+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile())return json(res,404,{error:'Not found'});
  const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.mp4':'video/mp4'};res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});fs.createReadStream(file).pipe(res);
  }catch{json(res,500,{error:'The local server could not complete this request'})}}).listen(port,'127.0.0.1',()=>console.log(`Market Watch http://localhost:${port}`));

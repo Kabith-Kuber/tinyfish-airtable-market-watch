@@ -1,20 +1,26 @@
-# Quality assurance
+# QA report
 
-## Functional run
+## Product behavior checked
 
-- TinyFish returned `COMPLETED` for the live Notion pricing task; see the timestamped `evidence/live-run.json`.
-- Four plans were validated, upserted by `Name`, and read back from Airtable. The latest repeated run reused the existing four record IDs, confirming update behavior.
-- The public Airtable shared view shows four plans. Three blank starter records were removed.
-- The Vercel production URL returns HTTP 200 and contains the Airtable Market Watch content rather than the older n8n page.
+- Linear and Asana are offered as explicit live source selections.
+- The workspace reads existing Airtable rows, researches public changelog pages with TinyFish, validates source links, writes updates, then reads back and verifies the saved fields.
+- Local tests pass for title normalization, hostile/invalid source URL rejection, and invalid source requests.
+- Browser checks pass for navigation, search and empty results, source/record inspection, CSV export, clipboard copy, presentation mode, reduced-motion behavior, and the 390px mobile layout.
+- The Vercel project production environment now contains the server-side integration variables. The root `api/` handlers stream real completed milestones and a final verified result.
 
-## Recording and film
+## Media review
 
-- Proof recording: continuous browser take, 1440 × 900, original timing, no cuts or acceleration. It starts at the public Airtable view, runs the local app, displays the result, and returns to Airtable.
-- First film review: checked stills at the hook, integration title, live run, Airtable output, and close. Found one awkward title wrap and one caption that predated the actual success state.
-- Refinement pass 1: reduced title size to keep “TinyFish finds it. Airtable holds it.” on one line.
-- Refinement pass 2: moved success and Airtable captions later to match the real recording, based on source frames near 52, 56, and 60 seconds.
-- Final export: 75 seconds, H.264 MP4, 1920 × 1080, 30 fps. Core story remains readable with sound off.
+- The launch film is 75 seconds, 1920 × 1080, 30 fps, H.264. It shows the actual Linear research result and Airtable record. The final seven seconds now have a restrained animated waterline and fish motif; a rendered still was inspected for legibility and alignment.
+- The separate proof recording at `site/recording/tinyfish-airtable-uncut-run.mp4` remains unchanged: 88.44 seconds, 1920 × 1080, 25 fps, continuous and unaccelerated.
+- The product video page labels the launch film and uninterrupted proof as different deliverables and links the voiceover script separately.
 
-## Known limits
+## Known constraints
 
-The public deployment is a saved-run replay and cannot initiate a credentialed run. The local runner can. The source table stores monthly, annual, URL, and checked time in `Notes`; a production schema should use dedicated typed fields. The proof shows Airtable's public shared view rather than a logged-in editing session. The film's footage is labeled 1.36× speed; the separate proof preserves real time.
+- TinyFish uses a synchronous live request. The page streams real step events, but does not expose a browser POV stream.
+- Vercel functions are configured for up to 300 seconds; whether a run completes within that window depends on the provider response and plan/runtime availability.
+- Airtable remains named `Pricing Intelligence` from the earlier setup, even though the data now represents product launches. The README makes this visible; renaming the remote table would require changing Airtable schema and deployment configuration.
+- The shared Airtable grid may also include older rows. The edited film focuses on current, source-linked product records; the app does not hide or delete existing data.
+
+## Final deployment check
+
+Pending: build and deploy the new landing page/API, confirm root and media routes return HTTP 200, confirm `/api/state` reports server configuration without exposing secrets, and execute one real hosted Linear run to verify streamed events and Airtable read-back.
