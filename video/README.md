@@ -5,11 +5,11 @@ The 60-second CurrentRun film uses the same production recording as the uninterr
     Copy-Item ../site/recording/tinyfish-airtable-uncut-run.mp4 public/current-run.mp4
     npx remotion render src/index.tsx CurrentRun output/current.mp4 --codec=h264
 
-The narration and scene starts are in src/narration.json. Real execution timestamps are in src/current-run.json. The voice is Kokoro af_heart. Earlier compositions below document previous releases.
+The narration and scene starts are in src/narration.json. Real execution timestamps are in src/current-run.json. The voice is Kokoro af_bella. Earlier compositions below document previous releases.
 
 # Current launch film
 
-The current public film is the 60-second `FastLaunch` composition in `src/fast-launch.tsx`. It uses original animated typography and workflow graphics, genuine captured execution highlights, and the lighter Kokoro `af_heart` voice. The current workspace has a newer aquatic progress design; the execution footage preserves the actual earlier run.
+The previous public film was the 60-second `FastLaunch` composition in `src/fast-launch.tsx`. It uses original animated typography and workflow graphics, genuine captured execution highlights, and the lighter Kokoro `af_heart` voice. The current workspace has a newer aquatic progress design; the execution footage preserves the actual earlier run.
 
 ```powershell
 npx remotion render src/index.tsx FastLaunch output/tinyfish-airtable-fast-launch.mp4 --codec=h264 --concurrency=4
@@ -47,3 +47,5 @@ Render the editable composition with `npm run render:launch`. The public 1080p v
 Additional exports in output/: 4K/60 upscale, 15-second teaser, silent version, and letterboxed vertical version. See ASSETS_AND_LICENSES.md for provenance and limits.
 
 To regenerate the narration, install Python packages with `pip install kokoro-onnx==0.4.7 soundfile`. Download `kokoro-v1.0.onnx` and `voices-v1.0.bin` from the model-files-v1.1 release linked in ASSETS_AND_LICENSES.md into `video/models/`, then run `python scripts/generate-voice.py` from this directory. The generator handles the speed dtype mismatch in that package version.
+
+

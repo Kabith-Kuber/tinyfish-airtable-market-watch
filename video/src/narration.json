@@ -1,56 +1,56 @@
 [
   {
     "start": 0.15,
-    "text": "What changed in your market this week? Start with the pages your team already checks.",
+    "text": "Your competitor just shipped. Can you find the release before your next team call? Watch this.",
     "file": "voiceover/01.wav",
-    "seconds": 4.48
+    "seconds": 5.16
   },
   {
-    "start": 4.880000000000001,
+    "start": 5.562666666666667,
     "text": "Open Market Watch. Pick Linear, Asana, or both. Here we are following the Linear changelog.",
     "file": "voiceover/02.wav",
-    "seconds": 5.7
+    "seconds": 5.74
   },
   {
-    "start": 10.826,
+    "start": 11.551333333333334,
     "text": "One click starts the research. First we check Airtable for releases the team already knows about.",
     "file": "voiceover/03.wav",
-    "seconds": 5.7
+    "seconds": 5.61
   },
   {
-    "start": 16.772,
+    "start": 17.412,
     "text": "Now Tiny Fish visits the live page. Watch the activity feed as the request moves from research to extraction.",
     "file": "voiceover/04.wav",
-    "seconds": 7.1
+    "seconds": 7.04
   },
   {
-    "start": 24.125999999999998,
+    "start": 24.701999999999998,
     "text": "Each update comes back with a title, a summary, and a link. Open that link when a launch deserves a closer look.",
     "file": "voiceover/05.wav",
-    "seconds": 6.68
+    "seconds": 6.78
   },
   {
-    "start": 31.05333333333333,
+    "start": 31.735999999999997,
     "text": "Next we match the release against existing records. That lets a second run update the team's notes.",
     "file": "voiceover/06.wav",
-    "seconds": 5.89
+    "seconds": 5.76
   },
   {
-    "start": 37.19133333333333,
+    "start": 37.745999999999995,
     "text": "Here is the verification step. We read the saved fields back from Airtable and compare them with the original result.",
     "file": "voiceover/07.wav",
-    "seconds": 6.89
+    "seconds": 6.85
   },
   {
-    "start": 44.332,
+    "start": 44.843999999999994,
     "text": "Look at the actual record. The team can see what shipped, where it came from, and when it was checked.",
     "file": "voiceover/08.wav",
-    "seconds": 5.08
+    "seconds": 5.1
   },
   {
-    "start": 49.659333333333336,
-    "text": "That gives your next competitive briefing a starting point everyone can inspect. Tiny Fish finds the update. Airtable keeps the evidence.",
+    "start": 50.19266666666666,
+    "text": "Walk into your next briefing with the release and the receipt. Tiny Fish finds it. Airtable keeps it.",
     "file": "voiceover/09.wav",
-    "seconds": 8.06
+    "seconds": 5.82
   }
 ]
